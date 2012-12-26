@@ -1,4 +1,4 @@
-# Release checklist
+## Release checklist
 
 This applies when tagging a new release.
 
@@ -7,7 +7,7 @@ This applies when tagging a new release.
 * git tag, git push
 * run scripts/do-split.sh
 
-# Component checklist
+## Component checklist
 
 This applies when adding a new component.
 
@@ -17,7 +17,7 @@ This applies when adding a new component.
 * create github repo for split
 * run scripts/do-split.sh
 
-# Sub-project checklist
+## Sub-project checklist
 
 This applies when creating a new sub-project that is not part of core.
 
