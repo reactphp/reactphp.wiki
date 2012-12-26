@@ -16,6 +16,7 @@ This applies when adding a new component.
 * modify scripts/do-split.sh
 * create github repo for split
 * run scripts/do-split.sh
+* packagist
 
 ## Sub-project checklist
 
