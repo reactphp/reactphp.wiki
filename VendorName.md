@@ -8,3 +8,8 @@ If you have a library called `foo` and your name is `johndoe`:
 Sorry for sounding so lawyery, but this really should be considered general netiquette. Don't use other people's names. Besides, you can give your own name more visibility like that as well.
 
 Many thanks!
+
+## See also
+
+* [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md)
+* [Packagist naming conventions](https://packagist.org/about)
