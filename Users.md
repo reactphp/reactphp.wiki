@@ -5,7 +5,7 @@ This is a non-exhaustive list of third-party projects using react.
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
 * [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
 * [rithis/find-your-domain](https://github.com/rithis/find-your-domain) - Domain name finder
-* [clue/Socks](https://github.com/clue/Socks) - SOCKS Protocol
+* [clue/socks](https://github.com/clue/socks) - SOCKS Proxy Protocol
 * [phergie](http://phergie.org) - IRC Bot
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [sculpin](http://sculpin.io) - Static Site Generator
