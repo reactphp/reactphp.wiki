@@ -2,5 +2,5 @@ The Stream component is modeled after the one found in node.js. As such, learnin
 
 Here are some good resources:
 
-* [Stream Handbook by @substack](https://github.com/substack/stream-handbook)
-* [Harnessing The Awesome Power Of Streams (@substack at LXJS 2012)](http://www.youtube.com/watch?v=lQAV3bPOYHo)
+* [Stream Handbook](https://github.com/substack/stream-handbook) by @substack
+* [Harnessing The Awesome Power Of Streams](http://www.youtube.com/watch?v=lQAV3bPOYHo) (@substack at LXJS 2012)
