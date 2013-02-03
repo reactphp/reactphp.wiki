@@ -9,5 +9,8 @@ This is a non-exhaustive list of third-party projects using react.
 * [phergie](http://phergie.org) - IRC Bot
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [sculpin](http://sculpin.io) - Static Site Generator
-* [React-Inotify](https://github.com/mkraemer/react-inotify)
-* [React-Mongrel2](https://github.com/evan108108/React-Mongrel2)
+* [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
+* [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
+* [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
+* [RobinvdVleuten/reactphp-nntp](https://github.com/RobinvdVleuten/reactphp-nntp)
+* [clue/psocksd](https://github.com/clue/psocksd)
