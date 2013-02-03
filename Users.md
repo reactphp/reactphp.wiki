@@ -9,3 +9,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [phergie](http://phergie.org) - IRC Bot
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [sculpin](http://sculpin.io) - Static Site Generator
+* [React-Inotify](https://github.com/mkraemer/react-inotify) - Inotify Bindings
