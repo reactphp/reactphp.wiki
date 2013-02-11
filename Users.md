@@ -14,3 +14,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
 * [RobinvdVleuten/reactphp-nntp](https://github.com/RobinvdVleuten/reactphp-nntp)
 * [clue/psocksd](https://github.com/clue/psocksd)
+* [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
