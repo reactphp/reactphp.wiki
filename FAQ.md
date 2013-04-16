@@ -17,15 +17,9 @@ What are blocking functions? Pretty much any existing PHP code that touches the 
 
 If you need to use blocking calls, move them to a separate process and use inter-process communication.
 
-## How can I use React with my web framework?
-
-You cannot use most existing frameworks and libraries because they contain blocking calls.
-
-You can use React with your existing site/project by having it run in parallel and use messaging communicating with it (see below). 
-
 ## How do I communicate between processes?
 
-Why should you do this?:
+Why should I do this?:
 
 * Blocking calls: If you rely on something that does blocking calls, you can have a pool of workers that handle them. You need the workers to talk to the main daemon process.
 
