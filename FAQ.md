@@ -1,4 +1,4 @@
-# How can I use blocking functions?
+## How can I use blocking functions?
 
 The short version is: *You can't*.
 
@@ -17,13 +17,13 @@ What are blocking functions? Pretty much any existing PHP code that touches the 
 
 If you really need to use blocking calls, move them to a separate process and use inter-process communication.
 
-# How can I use React with my web framework?
+## How can I use React with my web framework?
 
 You cannot use most existing frameworks and libraries because they contain blocking calls.
 
 See above.
 
-# How do I communicate between processes?
+## How do I communicate between processes?
 
 First of all, there's a few use cases for doing this.
 
