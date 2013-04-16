@@ -17,9 +17,19 @@ What are blocking functions? Pretty much any existing PHP code that touches the 
 
 If you need to use blocking calls, move them to a separate process and use inter-process communication.
 
+## How can I use React with my web framework?
+
+There's two answers to this question.
+
+The first one is: You can't, because it makes blocking calls.
+
+The second one is: You shouldn't. React is made for long-running scripts. Network daemons. Programs that need to handle lots of concurrent connections and stream data incrementally. Traditional synchronous PHP stacks are good at what they do. Share-nothing horizontally scalable architecture, short-lived scripts that serve small pages, then go away. Your web framework is made for websites, and websites are best served by something like nginx+fcgi or similar.
+
+So don't try to waste your time making it work with React.
+
 ## How do I communicate between processes?
 
-Why should I do this?:
+Why should I do this?
 
 * Blocking calls: If you rely on something that does blocking calls, you can have a pool of workers that handle them. You need the workers to talk to the main daemon process.
 
