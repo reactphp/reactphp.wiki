@@ -46,4 +46,4 @@ All of these use cases need the same thing: Inter-process communication. There's
 
 ## What about Threads?
 
-No. Never. 
+![No](http://www.reactiongifs.com/wp-content/uploads/2012/06/tracey-jordan-nope.gif)
