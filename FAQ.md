@@ -43,3 +43,7 @@ All of these use cases need the same thing: Inter-process communication. There's
 * [React/Stomp](https://github.com/reactphp/stomp): Allows you to connect to a message broker, such as RabbitMQ or Apollo.
 * [DNode-PHP](https://github.com/bergie/dnode-php): RPC protocol with implementations in many languages.
 * [Predis/Async](https://github.com/nrk/predis-async): Async driver for redis, which can be used for pub/sub or as a message queue.
+
+## What about Threads?
+
+No. Never. 
