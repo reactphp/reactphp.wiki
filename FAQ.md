@@ -47,3 +47,9 @@ All of these use cases need the same thing: Inter-process communication. There's
 ## What about Threads?
 
 ![No](http://www.reactiongifs.com/wp-content/uploads/2012/06/tracey-jordan-nope.gif)
+
+PHP is single threaded. Even if PHP supported threading, it's not a magic solution to concurrency problems. Threads are hard and threaded programming should be reserved for actual ninja rockstar cowboy wizard programmers.  
+
+React uses an event loop architecture, like Nginx.  Here is an excerpt from Nginx on scaling without threads:
+
+>Nginx is one of a handful of servers written to address the C10K problem. Unlike traditional servers, Nginx doesn't rely on threads to handle requests. Instead it uses a much more scalable event-driven (asynchronous) architecture. This architecture uses small, but more importantly, predictable amounts of memory under load.
