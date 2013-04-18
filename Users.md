@@ -17,3 +17,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
 * [clue/socket-react](https://github.com/clue/socket-react) - Binding for low level sockets (ext-sockets)
 * [clue/icmp-react](https://github.com/clue/icmp-react) - Binding for ICMP
+* [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for React
