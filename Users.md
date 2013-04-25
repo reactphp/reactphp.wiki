@@ -12,7 +12,7 @@ This is a non-exhaustive list of third-party projects using react.
 * [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
 * [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
-* [RobinvdVleuten/reactphp-nntp](https://github.com/RobinvdVleuten/reactphp-nntp)
+* [RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)
 * [clue/psocksd](https://github.com/clue/psocksd)
 * [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
 * [clue/socket-react](https://github.com/clue/socket-react) - Binding for low level sockets (ext-sockets)
