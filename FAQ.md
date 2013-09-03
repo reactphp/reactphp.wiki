@@ -44,10 +44,12 @@ All of these use cases need the same thing: Inter-process communication. There's
 * [DNode-PHP](https://github.com/bergie/dnode-php): RPC protocol with implementations in many languages.
 * [Predis/Async](https://github.com/nrk/predis-async): Async driver for redis, which can be used for pub/sub or as a message queue.
 
-## What about Threads?
+## What about threads?
 
 ![No](http://www.reactiongifs.com/wp-content/uploads/2012/06/tracey-jordan-nope.gif)
 
-PHP is single threaded. Therefore it is technically impossible to do multithreading in PHP.
+PHP usually runs in a single-threaded environment. The engine is generally capable of multithreading, but not many SAPIs actually take advantage of that. In addition, there is the [pthreads](http://php.net/manual/en/book.pthreads.php) extension (beta) that exposes threads to PHP users.
 
-React is based on an event loop, which allows for concurrent network I/O within a single thread. It has a very low overhead, which allows it to handle many connections simultaneously. This is the same model that Nginx uses, and it's one of the approaches for solving the C10K problem.
+If you are I/O bound, you don't need threads. React gives you async I/O in a single process. Even though there is a single thread of execution, the I/O is concurrent.
+
+For CPU-bound programs, you might get some benefits out of parallel execution with pthreads. But it is a very complex topic and beyond the scope of React. Avoid it if you can. Learn how it works before you use it. And [read this](http://www.reddit.com/r/PHP/comments/1jo517/multithreading_in_php_with_pthreads/).
