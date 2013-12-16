@@ -20,3 +20,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for React
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
+* [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
