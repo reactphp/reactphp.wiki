@@ -21,3 +21,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
+* [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
