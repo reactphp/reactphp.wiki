@@ -22,3 +22,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
+* [recoil/recoil](https://github.com/recoilphp/recoil) - A generator-based coroutine kernel
