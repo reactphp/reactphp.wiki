@@ -52,4 +52,7 @@ PHP usually runs in a single-threaded environment. The engine is generally capab
 
 If you are I/O bound, you don't need threads. React gives you async I/O in a single process. Even though there is a single thread of execution, the I/O is concurrent.
 
-For CPU-bound programs, you might get some benefits out of parallel execution with pthreads. But it is a very complex topic and beyond the scope of React. Avoid it if you can. Learn how it works before you use it. And [read this](http://www.reddit.com/r/PHP/comments/1jo517/multithreading_in_php_with_pthreads/).
+Multithreading is a common strategy to increase the performance is CPU bound programs. Research aimed at leveraging threads is underway, but it out of the scope of this document. Learn how it works before you use it. And [read this](https://gist.github.com/krakjoe/6437782/).
+
+Spawning a thread per connection is not a scalable strategy. A possible candidate pattern to implement pthreads in React can be seen here:
+![Threaded Reactor](http://i.imgur.com/ffzqSZ3.png)
