@@ -48,11 +48,13 @@ All of these use cases need the same thing: Inter-process communication. There's
 
 ![No](http://www.reactiongifs.com/wp-content/uploads/2012/06/tracey-jordan-nope.gif)
 
-PHP usually runs in a single-threaded environment. The engine is generally capable of multithreading, but not many SAPIs actually take advantage of that. In addition, there is the [pthreads](http://php.net/manual/en/book.pthreads.php) extension (beta) that exposes threads to PHP users.
+PHP usually runs in a single-threaded environment. The engine is generally capable of multithreading, but not many SAPIs actually take advantage of that. In addition, there is the [pthreads](http://php.net/manual/en/book.pthreads.php) extension that exposes threads to PHP users.
 
 If you are I/O bound, you don't need threads. React gives you async I/O in a single process. Even though there is a single thread of execution, the I/O is concurrent.
 
-Multithreading is a common strategy to increase the performance is CPU bound programs. Research aimed at leveraging threads is underway, but it out of the scope of this document. Learn how it works before you use it. And [read this](https://gist.github.com/krakjoe/6437782/).
+Multithreading is a common strategy to increase the performance in CPU bound programs. Research aimed at leveraging threads is underway, but it out of the scope of this document. **Learn how multithreading works before you use it**. And **[READ THIS](https://gist.github.com/krakjoe/6437782/)**.
 
 Spawning a thread per connection is not a scalable strategy. A possible candidate pattern to implement pthreads in React can be seen here:
+
+
 ![Threaded Reactor](http://i.imgur.com/ffzqSZ3.png)
