@@ -8,3 +8,5 @@
  LibUvLoop        | unstable | Source       | libuv       
 
 Note: Requirements are OS system requirements, usually fulfilled with system package manager. 
+
+Note: For performance consideration see benchmarks like http://libev.schmorp.de/bench.html
