@@ -23,3 +23,6 @@ This is a non-exhaustive list of third-party projects using react.
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
 * [recoil/recoil](https://github.com/recoilphp/recoil) - A generator-based coroutine kernel
+* [clue/zenity-react](https://github.com/clue/zenity-react) - Build graphical desktop (GUI) applications in PHP
+* [clue/redis-react](https://github.com/clue/redis-react) - Async redis client implementation in PHP
+* [clue/redis-server](https://github.com/clue/redis-server) - A redis server implementation in pure PHP
