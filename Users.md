@@ -27,3 +27,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/redis-react](https://github.com/clue/redis-react) - Async redis client implementation in PHP
 * [clue/redis-server](https://github.com/clue/redis-server) - A redis server implementation in pure PHP
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
+* [clue/wol-react](https://github.com/clue/reactphp-wake-on-lan) - Turn on PCs with Wake-on-LAN (WOL)
