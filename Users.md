@@ -15,17 +15,17 @@ This is a non-exhaustive list of third-party projects using react.
 * [RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)
 * [clue/psocksd](https://github.com/clue/psocksd)
 * [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
-* [clue/socket-react](https://github.com/clue/socket-react) - Binding for low level sockets (ext-sockets)
-* [clue/icmp-react](https://github.com/clue/icmp-react) - Binding for ICMP
+* [clue/socket-react](https://github.com/clue/reactphp-socket) - Binding for low level sockets (ext-sockets)
+* [clue/icmp-react](https://github.com/clue/reactphp-icmp) - Binding for ICMP (ping)
 * [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for React
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
 * [recoil/recoil](https://github.com/recoilphp/recoil) - A generator-based coroutine kernel
-* [clue/zenity-react](https://github.com/clue/zenity-react) - Build graphical desktop (GUI) applications in PHP
-* [clue/redis-react](https://github.com/clue/redis-react) - Async redis client implementation in PHP
-* [clue/redis-server](https://github.com/clue/redis-server) - A redis server implementation in pure PHP
+* [clue/zenity-react](https://github.com/clue/reactphp-zenity) - Build graphical desktop (GUI) applications in PHP
+* [clue/redis-react](https://github.com/clue/reactphp-redis) - Async redis client implementation in PHP
+* [clue/redis-server](https://github.com/clue/reactphp-redis-server) - A redis server implementation in pure PHP
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
 * [clue/wol-react](https://github.com/clue/reactphp-wake-on-lan) - Turn on PCs with Wake-on-LAN (WOL)
 * [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
