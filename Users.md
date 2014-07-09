@@ -31,3 +31,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
 * [clue/buzz-react](https://github.com/clue/reactphp-buzz) - Simple Promise-based HTTP client
 * [clue/asterisk-ami-react](https://github.com/clue/reactphp-asterisk-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
+* [clue/solusvm-api-react](https://github.com/clue/reactphp-solusvm-api) - Use the SolusVM API to manage your VPS box
