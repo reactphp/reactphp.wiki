@@ -33,3 +33,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/asterisk-ami-react](https://github.com/clue/reactphp-asterisk-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
 * [clue/solusvm-api-react](https://github.com/clue/reactphp-solusvm-api) - Use the SolusVM API to manage your VPS box
 * [clue/packagist-api-react](https://github.com/clue/reactphp-packagist-api) - Async access to packagist.org's HTTP API
+* [clue/php-soap-react](https://github.com/clue/php-soap-react) - Async SOAP WebService client
