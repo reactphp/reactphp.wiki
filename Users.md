@@ -38,3 +38,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
 * [clue/stdio-react](https://github.com/clue/php-stdio-react) - Async console input & output
 * [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
+* [clue/docker-react](https://github.com/clue/php-docker-react) - Async/streaming Docker container API
