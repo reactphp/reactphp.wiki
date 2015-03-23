@@ -41,3 +41,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/docker-react](https://github.com/clue/php-docker-react) - Async/streaming Docker container API
 * [clue/shell-react](https://github.com/clue/php-shell-react) - Async commands within any interactive shell command
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
+* [clue/multicast-react](https://github.com/clue/php-multicast-react) - Event-driven multicast UDP messages
