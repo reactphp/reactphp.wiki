@@ -43,3 +43,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
 * [clue/multicast-react](https://github.com/clue/php-multicast-react) - Event-driven multicast UDP messages
 * [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
+* [khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client
