@@ -44,3 +44,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/multicast-react](https://github.com/clue/php-multicast-react) - Event-driven multicast UDP messages
 * [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
 * [khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client
+* [clue/ssdp-react](https://github.com/clue/php-ssdp-react) - UPnP's Simple Service Discovery Protocol (SSDP)
