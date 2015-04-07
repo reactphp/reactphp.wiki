@@ -46,3 +46,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client
 * [clue/ssdp-react](https://github.com/clue/php-ssdp-react) - UPnP's Simple Service Discovery Protocol (SSDP)
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
+* [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
