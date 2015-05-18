@@ -48,3 +48,4 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [clue/quassel-react](https://github.com/clue/php-quassel-react) - Event-driven access to your Quassel IRC core
+* [dpovshed/octopus](https://github.com/dpovshed/octopus) - Sitemap.xml checker
