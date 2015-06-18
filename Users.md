@@ -34,7 +34,7 @@ This is a non-exhaustive list of third-party projects using react.
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/packagist-api-react](https://github.com/clue/php-packagist-api-react) - Async access to packagist.org's HTTP API
 * [clue/soap-react](https://github.com/clue/php-soap-react) - Async SOAP WebService client
-* [marcj/php-pm](https://github.com/marcj/php-pm) - CLI process manager for Request-Response PHP Applications
+* [php-pm/php-pm](https://github.com/php-pm/php-pm) - CLI process manager for Request-Response PHP Applications
 * [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
 * [clue/stdio-react](https://github.com/clue/php-stdio-react) - Async console input & output
 * [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
