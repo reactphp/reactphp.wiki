@@ -10,7 +10,7 @@ These components were also exported via a subtree split script into individual r
 This approach worked out good at the start but soon after turned out to be hard to maintain.
 
 Nowadays, each component lives in its own, individual repository.
-This also means each components has its own code base, PRs, issues, tags and ultimately release cycle.
+This also means each components has its own code base, maintainers, PRs, issues, tags and ultimately release cycle.
 
 ## Release checklist
 
@@ -24,6 +24,10 @@ This applies when tagging a new release.
 
 This applies when creating a new component.
 
+* Create GitHub repository in the reactphp organization (create repository "reactphp/foo")
+* Create new team with the same name as the component (create new team named "foo")
+* Assign push access for team to Github repository (team "foo" can push to "reactphp/foo")
+* Add individual maintainers to team (add user "bar" to team "foo")
 * composer.json, phpunit.xml
 * packagist
 * travis
