@@ -1,4 +1,6 @@
-This is a non-exhaustive list of third-party projects using react.
+This is a non-exhaustive list of third-party projects using React.
+
+You've created a new component, library or application built on top of React? Awesome! Let the world know and add it to this list :)
 
 * [cboden/Ratchet](https://github.com/cboden/Ratchet) - WebSocket Server
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
