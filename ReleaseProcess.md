@@ -16,9 +16,9 @@ This also means each components has its own code base, maintainers, PRs, issues,
 
 This applies when tagging a new release.
 
-* make sure CHANGELOG is complete
-* set CHANGELOG release date in stone
-* git tag, git push
+* make sure `CHANGELOG.md` is complete
+* set `CHANGELOG.md` release date in stone
+* `$ git tag`, `$ git push`
 
 ## Component checklist
 
@@ -28,7 +28,14 @@ This applies when creating a new component.
 * Create new team with the same name as the component (create new team named "foo")
 * Assign push access for team to Github repository (team "foo" can push to "reactphp/foo")
 * Add individual maintainers to team (add user "bar" to team "foo")
-* composer.json, phpunit.xml
-* packagist
-* travis
-* GitHub IRC hook
+* Set up services:
+  * Packagist
+  * Travis CI
+  * GitHub IRC hook
+* Check the following files:
+  * `composer.json`
+  * `phpunit.xml`
+  * `.travis.yml`
+  * `LICENSE`
+  * `README.md`
+  * `CHANGELOG.md`
