@@ -18,7 +18,9 @@ This applies when tagging a new release.
 
 * make sure `CHANGELOG.md` is complete
 * set `CHANGELOG.md` release date in stone
-* `$ git tag`, `$ git push`
+* `$ git tag -a` (annotated git tag)
+* `$ git push`
+* Copy-paste the section from the `CHANGELOG.md` to the repositories' releases page (GitHub feature)
 
 ## Component checklist
 
