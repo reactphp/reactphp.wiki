@@ -52,3 +52,4 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/quassel-react](https://github.com/clue/php-quassel-react) - Event-driven access to your Quassel IRC core
 * [dpovshed/octopus](https://github.com/dpovshed/octopus) - Sitemap.xml checker
 * [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
+* [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
