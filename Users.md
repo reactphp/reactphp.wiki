@@ -54,3 +54,4 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
 * [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
+* [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
