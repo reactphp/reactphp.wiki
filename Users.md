@@ -55,3 +55,4 @@ You've created a new component, library or application built on top of React? Aw
 * [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 * [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
+* [clue/promise-stream-react](https://github.com/clue/php-promise-stream-react) - link between Promise-land and Stream-land
