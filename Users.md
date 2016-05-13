@@ -56,3 +56,4 @@ You've created a new component, library or application built on top of React? Aw
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 * [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
 * [clue/promise-stream-react](https://github.com/clue/php-promise-stream-react) - link between Promise-land and Stream-land
+* [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
