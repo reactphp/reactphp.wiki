@@ -11,6 +11,8 @@ You've created a new component, library or application built on top of React? Aw
 * [phergie](http://phergie.org) - IRC Bot
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [sculpin](http://sculpin.io) - Static Site Generator
+* [bitwasp/bitcoin-p2p](https://github.com/Bit-Wasp/bitcoin-p2p-php) Bitcoin P2P network bindings
+* [bitwasp/stratum](https://github.com/Bit-Wasp/stratum-php) - Bitcoin wallet & mining transport library using Stratum
 * [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
 * [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
