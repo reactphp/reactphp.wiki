@@ -62,6 +62,6 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
 
 
-## Cache implmentations
+## Cache implementations
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
 * [WyriHaximus/react-cache-filesystem](https://github.com/wyrihaximus/reactphp-cache-filesystem)
