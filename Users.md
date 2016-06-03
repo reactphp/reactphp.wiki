@@ -60,6 +60,7 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/promise-stream-react](https://github.com/clue/php-promise-stream-react) - link between Promise-land and Stream-land
 * [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
+* [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
 
 
 ## Cache implementations
