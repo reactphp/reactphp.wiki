@@ -62,6 +62,7 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
+* [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 
 
 ## Cache implementations
