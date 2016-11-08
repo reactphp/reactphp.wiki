@@ -7,7 +7,7 @@ You've created a new component, library or application built on top of React? Aw
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
 * [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
 * [rithis-archive/find-your-domain](https://github.com/rithis-archive/find-your-domain) - Domain name finder
-* [clue/socks-react](https://github.com/clue/php-socks-react) - SOCKS Tunnel Proxy Client and Server
+* [clue/socks-react](https://github.com/clue/php-socks-react) - Async SOCKS tunnel proxy client
 * [phergie](http://phergie.org) - IRC Bot
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [sculpin](http://sculpin.io) - Static Site Generator
@@ -17,7 +17,7 @@ You've created a new component, library or application built on top of React? Aw
 * [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
 * [RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)
-* [clue/psocksd](https://github.com/clue/psocksd)
+* [clue/psocksd](https://github.com/clue/psocksd) - Async PHP SOCKS server daemon
 * [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
 * [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
@@ -63,7 +63,7 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
-
+* [clue/socks-server](https://github.com/clue/php-socks-react) - Async SOCKS tunnel proxy server
 
 ## Cache implementations
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
