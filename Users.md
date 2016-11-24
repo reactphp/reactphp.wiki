@@ -64,6 +64,7 @@ You've created a new component, library or application built on top of React? Aw
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
+* [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
 
 ## Cache implementations
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
