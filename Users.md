@@ -66,6 +66,7 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
 * [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
 * [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 compatible middleware
+* [thorr/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asyncronous client for InfluxDB.
 
 ## Cache implementations
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
