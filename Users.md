@@ -2,6 +2,8 @@ This is a non-exhaustive list of third-party projects using React.
 
 You've created a new component, library or application built on top of React? Awesome! Let the world know and add it to this list :)
 
+Chronologically sorted by date of first (public) appearance:
+
 * [cboden/Ratchet](https://github.com/cboden/Ratchet) - WebSocket Server
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
@@ -62,12 +64,12 @@ You've created a new component, library or application built on top of React? Aw
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
-* [tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
 * [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
 * [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 compatible middleware
 * [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asyncronous client for InfluxDB.
+* [tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications
 
 ## Cache implementations
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
