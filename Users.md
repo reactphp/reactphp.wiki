@@ -67,7 +67,7 @@ Chronologically sorted by date of first (public) appearance:
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
 * [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
-* [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 compatible middleware
+* [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware
 * [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asyncronous client for InfluxDB.
 * [tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications
 
