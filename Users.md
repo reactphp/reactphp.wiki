@@ -1,6 +1,6 @@
-This is a non-exhaustive list of third-party projects using React.
+This is a non-exhaustive list of third-party projects using ReactPHP.
 
-You've created a new component, library or application built on top of React? Awesome! Let the world know and add it to this list :)
+You've created a new component, library or application built on top of ReactPHP? Awesome! Let the world know and add it to this list :)
 
 Categorized and sorted by name:
 
@@ -93,7 +93,7 @@ Categorized and sorted by name:
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
 * [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
-* [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for React
+* [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for ReactPHP
 
 ## Misc
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
