@@ -45,6 +45,10 @@ Categorized and sorted by name:
 ## GUI
 * [clue/zenity-react](https://github.com/clue/php-zenity-react) - Build graphical desktop (GUI) applications in PHP
 
+## Logging
+* [wyrihaximus/react-child-process-psr-3](https://github.com/WyriHaximus/reactphp-child-process-psr-3) - Wrap monolog inside a child process and present it as PSR-3 logger
+* [wyrihaximus/react-psr-3-loggly](https://github.com/WyriHaximus/reactphp-psr-3-loggly) - PSR-3 Loggly logger build on `react/http-client`
+
 ## Network Utilies
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
