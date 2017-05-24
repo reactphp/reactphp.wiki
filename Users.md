@@ -5,6 +5,12 @@ You've created a new component, library or application built on top of ReactPHP?
 Categorized and sorted by name:
 
 ## API Clients
+* [api-clients/github](https://github.com/php-api-clients/github) - Async first Github API client
+* [api-clients/pusher](https://github.com/php-api-clients/pusher) - Async first Pusher API client
+* [api-clients/rabbitmq-management](https://github.com/php-api-clients/rabbitmq-management) - Async first RabbitMQ Management API client
+* [api-clients/travis](https://github.com/php-api-clients/travis) - Async first TravisCI API client
+* [api-clients/twitter](https://github.com/php-api-clients/twitter) - Async first Twitter API client
+* [api-clients/weather-underground](https://github.com/php-api-clients/weather-underground) - Async first Weather Underground API client
 * [clue/packagist-api-react](https://github.com/clue/php-packagist-api-react) - Async access to packagist.org's HTTP API
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
 * [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asyncronous client for InfluxDB.
