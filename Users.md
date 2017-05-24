@@ -109,6 +109,9 @@ Categorized and sorted by name:
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
 * [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
 * [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for ReactPHP
+* [wyrihaximus/react-event-loop-inspector](https://github.com/WyriHaximus/reactphp-event-loop-inspector) - Inspect what is going on inside the event-loop
+* [wyrihaximus/react-event-loop-inspector-f42](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42) - Keep an eye on how much IO data is going through streams
+* [wyrihaximus/react-event-loop-inspector-f42-bunny](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42-bunny) - `wyrihaximus/react-event-loop-inspector-f42-bunny` bindings for Bunny
 
 ## Misc
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
