@@ -34,6 +34,7 @@ Categorized and sorted by name:
 * [recoil/recoil](https://github.com/recoilphp/recoil) - A generator-based coroutine kernel
 
 ## HTTP Clients
+* [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
 * [clue/buzz-react](https://github.com/clue/php-buzz-react) - Simple Promise-based HTTP client
 * [khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client
 * [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
