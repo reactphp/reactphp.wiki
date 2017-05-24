@@ -17,6 +17,12 @@ Categorized and sorted by name:
 * [WyriHaximus/react-cache-filesystem](https://github.com/wyrihaximus/reactphp-cache-filesystem)
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
 
+## Child Process
+* [wyrihaximus/cpu-core-detector](https://github.com/WyriHaximus/php-cpu-core-detector) - Linux only detection of CPU core count
+* [wyrihaximus/react-child-process-messenger](https://github.com/WyriHaximus/reactphp-child-process-messenger) - RPC based child process messenger
+* [wyrihaximus/react-child-process-promise](https://github.com/WyriHaximus/reactphp-child-process-promise) - Run a child process and return the output via a promise
+* [wyrihaximus/react-child-process-pool](https://github.com/WyriHaximus/reactphp-child-process-pool) - Pool child processes, based on `wyrihaximus/react-child-process-messenger`
+
 ## Coroutines
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
 * [recoil/recoil](https://github.com/recoilphp/recoil) - A generator-based coroutine kernel
