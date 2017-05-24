@@ -33,6 +33,7 @@ Categorized and sorted by name:
 * [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
 * [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
+* [wyrihaximus/react-guzzle-psr7](https://github.com/WyriHaximus/react-guzzle-psr7) - ReactPHP Handler for Guzzle 6.x
 
 ## GUI
 * [clue/zenity-react](https://github.com/clue/php-zenity-react) - Build graphical desktop (GUI) applications in PHP
