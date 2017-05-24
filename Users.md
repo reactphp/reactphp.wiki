@@ -31,10 +31,6 @@ Categorized and sorted by name:
 ## GUI
 * [clue/zenity-react](https://github.com/clue/php-zenity-react) - Build graphical desktop (GUI) applications in PHP
 
-## Message Queues
-* [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
-* [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
-
 ## Network Utilies
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
@@ -49,10 +45,6 @@ Categorized and sorted by name:
 * [RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)
 * [tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications
 * [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
-
-## Redis Clients
-* [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
-* [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 
 ## Shell
 * [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
@@ -81,6 +73,15 @@ Categorized and sorted by name:
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
+
+### Message Queues
+* [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
+* [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
+
+### Reddis Clients
+* [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
+* [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
+
 
 ## Stream Utilities
 * [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
