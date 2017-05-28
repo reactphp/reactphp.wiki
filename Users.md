@@ -26,7 +26,9 @@ Categorized and sorted by name:
 ## Child Process
 * [wyrihaximus/cpu-core-detector](https://github.com/WyriHaximus/php-cpu-core-detector) - Linux only detection of CPU core count
 * [wyrihaximus/react-child-process-messenger](https://github.com/WyriHaximus/reactphp-child-process-messenger) - RPC based child process messenger
+* [wyrihaximus/react-child-process-closure](https://github.com/WyriHaximus/reactphp-child-process-closure) - Child process child class that is made to run closures passed from the child process' parent
 * [wyrihaximus/react-child-process-promise](https://github.com/WyriHaximus/reactphp-child-process-promise) - Run a child process and return the output via a promise
+* [wyrihaximus/react-child-process-promise-closure](https://github.com/WyriHaximus/reactphp-child-process-promise-closure) - Run a closure in a child process and return the result via a promise
 * [wyrihaximus/react-child-process-pool](https://github.com/WyriHaximus/reactphp-child-process-pool) - Pool child processes, based on `wyrihaximus/react-child-process-messenger`
 
 ## Coroutines
