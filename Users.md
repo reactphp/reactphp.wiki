@@ -51,7 +51,7 @@ Categorized and sorted by name:
 * [wyrihaximus/react-child-process-psr-3](https://github.com/WyriHaximus/reactphp-child-process-psr-3) - Wrap monolog inside a child process and present it as PSR-3 logger
 * [wyrihaximus/react-psr-3-loggly](https://github.com/WyriHaximus/reactphp-psr-3-loggly) - PSR-3 Loggly logger build on `react/http-client`
 
-## Network Utilies
+## Network Utilities
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
 * [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
@@ -83,7 +83,7 @@ Categorized and sorted by name:
 * [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
 * [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
 
-## Services Clients
+## Service Clients
 * [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
 * [clue/ami-react](https://github.com/clue/php-ami-react) - Event-driven access to the Asterisk Manager Interface (AMI)
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
@@ -98,7 +98,7 @@ Categorized and sorted by name:
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 
-### Reddis Clients
+### Redis Clients
 * [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 
