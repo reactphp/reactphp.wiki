@@ -122,6 +122,7 @@ Categorized and sorted by name:
 ## Misc
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [dpovshed/octopus](https://github.com/dpovshed/octopus) - Sitemap.xml checker
+* [eole-io/sandstone](https://github.com/eole-io/sandstone) - Silex RestApi with Websockets
 * [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [sculpin](http://sculpin.io) - Static Site Generator
