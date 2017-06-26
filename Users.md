@@ -49,7 +49,8 @@ Categorized and sorted by name:
 
 ## Logging
 * [wyrihaximus/react-child-process-psr-3](https://github.com/WyriHaximus/reactphp-child-process-psr-3) - Wrap monolog inside a child process and present it as PSR-3 logger
-* [wyrihaximus/react-psr-3-loggly](https://github.com/WyriHaximus/reactphp-psr-3-loggly) - PSR-3 Loggly logger build on `react/http-client`
+* [wyrihaximus/react-psr-3-loggly](https://github.com/WyriHaximus/reactphp-psr-3-loggly) - PSR-3 Loggly logger, build on `react/http-client`
+* [wyrihaximus/react-psr-3-stdio ](https://github.com/WyriHaximus/reactphp-psr-3-stdio) - PSR-3 logger that logs to STDOUT, build on `clue/stdio-react`
 
 ## Network Utilities
 * [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
