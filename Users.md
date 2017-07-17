@@ -110,7 +110,8 @@ Categorized and sorted by name:
 * [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
 * [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
-* [wyrihaximus/react-stream-hash](https://github.com/WyriHaximus/reactphp-stream-hash) - Hash any given readable or  writable stream
+* [wyrihaximus/react-stream-base64](https://github.com/WyriHaximus/reactphp-stream-base64) - Base64 encode or decode any readable or writable stream
+* [wyrihaximus/react-stream-hash](https://github.com/WyriHaximus/reactphp-stream-hash) - Hash any given readable or writable stream
 
 ## Utilities
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
