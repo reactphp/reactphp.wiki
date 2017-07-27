@@ -112,6 +112,7 @@ Categorized and sorted by name:
 * [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
 * [wyrihaximus/react-stream-base64](https://github.com/WyriHaximus/reactphp-stream-base64) - Base64 encode or decode any readable or writable stream
 * [wyrihaximus/react-stream-hash](https://github.com/WyriHaximus/reactphp-stream-hash) - Hash any given readable or writable stream
+* [wyrihaximus/react-stream-json](https://github.com/WyriHaximus/reactphp-stream-json) - Incremental JSON stream
 
 ## Utilities
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
