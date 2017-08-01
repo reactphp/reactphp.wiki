@@ -79,6 +79,7 @@ Categorized and sorted by name:
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
 * [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
+* [leproxy/leproxy](https://github.com/leproxy/leproxy) - LeProxy HTTP/SOCKS proxy server
 * [phergie](http://phergie.org) - IRC Bot
 * [php-pm/php-pm](https://github.com/php-pm/php-pm) - CLI process manager for Request-Response PHP Applications
 * [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
