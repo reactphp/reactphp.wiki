@@ -1,11 +1,11 @@
-This page describes how releases of React's individual components are handled.
-As such, this information mostly applies to React's component maintainers instead of their users (consumers).
+This page describes how releases of ReactPHP's individual components are handled.
+As such, this information mostly applies to ReactPHP's component maintainers instead of their users (consumers).
 
 We're putting this information out here in order to maintain a transparent process and achieve consistent results.
 
 ## Components
 
-React used to consist of a *core* repository containing all evented *core components*.
+ReactPHP used to consist of a *core* repository containing all evented *core components*.
 These components were also exported via a subtree split script into individual read-only repositories.
 This approach worked out good at the start but soon after turned out to be hard to maintain.
 
