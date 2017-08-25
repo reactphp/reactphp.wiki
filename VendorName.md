@@ -1,4 +1,4 @@
-If you create a project based on React, that's awesome!
+If you create a project based on ReactPHP, that's awesome!
 
 Please release it under your name instead of using the react vendor name for it. The namespace implies affiliation with the project, which is confusing to users if it is not the case. What this means is that you should not use `React` as the top-level PHP namespace, and not use `react` as the composer namespace.
 
@@ -13,6 +13,6 @@ Many thanks!
 
 ## See also
 
-* [[List of third-party projects using React|users]]
+* [[List of third-party projects using ReactPHP|users]]
 * [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md)
 * [Packagist naming conventions](https://packagist.org/about)
