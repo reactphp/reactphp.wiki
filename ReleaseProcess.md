@@ -16,10 +16,16 @@ This also means each components has its own code base, maintainers, PRs, issues,
 
 This applies when tagging a new release.
 
+* make sure milestone on GitHub has all issues closed
+  (otherwise delay release or move issues to other milestone as appropriate)
+* close milestone on GitHub
 * make sure `CHANGELOG.md` is complete
+  (each item should have ticket number for reference and author for attribution noted)
 * set `CHANGELOG.md` release date in stone
-* `$ git tag -a` (annotated git tag)
-* `$ git push`
+* If applicable, update `README.md` to include new release tag
+* `$ git commit`
+* `$ git tag -a vX.Y.Z` (annotated git tag)
+* `$ git push origin master vX.Y.Z`
 * Copy-paste the section from the `CHANGELOG.md` to the repositories' releases page (GitHub feature)
 
 ## Component checklist
