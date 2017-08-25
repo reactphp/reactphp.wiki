@@ -2,7 +2,7 @@
 
 The short version is: *You can't*.
 
-React is based on non-blocking I/O. Since PHP is single-threaded, that means that you cannot make any blocking calls without blocking the entire process. Which means that if you have 1K concurrent users, if each one blocks for just one millisecond, it will block the entire process for a whole second.
+ReactPHP is based on non-blocking I/O. Since PHP is single-threaded, that means that you cannot make any blocking calls without blocking the entire process. Which means that if you have 1K concurrent users, if each one blocks for just one millisecond, it will block the entire process for a whole second.
 
 What are blocking functions? Pretty much any existing PHP code that touches the filesystem or the network. This includes, but is not limited to:
 
@@ -17,15 +17,15 @@ What are blocking functions? Pretty much any existing PHP code that touches the 
 
 If you need to use blocking calls, move them to a separate process and use inter-process communication.
 
-## How can I use React with my web framework?
+## How can I use ReactPHP with my web framework?
 
 There's two answers to this question.
 
 The first one is: You can't, because it makes blocking calls.
 
-The second one is: You shouldn't. React is made for long-running scripts. Network daemons. Programs that need to handle lots of concurrent connections and stream data incrementally. Traditional synchronous PHP stacks are good at what they do. Share-nothing horizontally scalable architecture, short-lived scripts that serve small pages, then go away. Your web framework is made for websites, and websites are best served by something like nginx+fcgi or similar.
+The second one is: You shouldn't. ReactPHP is made for long-running scripts. Network daemons. Programs that need to handle lots of concurrent connections and stream data incrementally. Traditional synchronous PHP stacks are good at what they do. Share-nothing horizontally scalable architecture, short-lived scripts that serve small pages, then go away. Your web framework is made for websites, and websites are best served by something like nginx+fcgi or similar.
 
-So don't try to waste your time making it work with React.
+So don't try to waste your time making it work with ReactPHP.
 
 ## How do I communicate between processes?
 
@@ -50,11 +50,11 @@ All of these use cases need the same thing: Inter-process communication. There's
 
 PHP usually runs in a single-threaded environment. The engine is generally capable of multithreading, but not many SAPIs actually take advantage of that. In addition, there is the [pthreads](http://php.net/manual/en/book.pthreads.php) extension that exposes threads to PHP users.
 
-If you are I/O bound, you don't need threads. React gives you async I/O in a single process. Even though there is a single thread of execution, the I/O is concurrent.
+If you are I/O bound, you don't need threads. ReactPHP gives you async I/O in a single process. Even though there is a single thread of execution, the I/O is concurrent.
 
 Multithreading is a common strategy to increase the performance in CPU bound programs. Research aimed at leveraging threads is underway, but it is out of the scope of this document. **Learn how multithreading works before you use it**. And **[READ THIS](https://gist.github.com/krakjoe/6437782/)**.
 
-Spawning a thread per connection is not a scalable strategy. A possible candidate pattern to implement pthreads in React can be seen here:
+Spawning a thread per connection is not a scalable strategy. A possible candidate pattern to implement pthreads in ReactPHP can be seen here:
 
 
 ![Threaded Reactor](http://i.imgur.com/ffzqSZ3.png)
