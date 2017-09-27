@@ -1,6 +1,6 @@
 This is a non-exhaustive list of third-party projects using ReactPHP.
 
-You've created a new component, library or application built on top of ReactPHP? Awesome! Let the world know and add it to this list :)
+You've created a new component, library or application built on top of ReactPHP? Awesome! Let the world know and add it to this list :). A list of middleware for `react/http` is available in the [HTTP wiki](https://github.com/reactphp/http/wiki/Middleware).
 
 Categorized and sorted by name:
 
