@@ -118,6 +118,7 @@ Categorized and sorted by name:
 ## Utilities
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
+* [cubetools/react-settle-promise](https://github.com/EmchBerger/react-settle-promise) - Settle function for react/promise
 * [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
 * [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for ReactPHP
 * [wyrihaximus/react-event-loop-inspector](https://github.com/WyriHaximus/reactphp-event-loop-inspector) - Inspect what is going on inside the event-loop
