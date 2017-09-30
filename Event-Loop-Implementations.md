@@ -6,6 +6,7 @@
  ExtEventLoop     | stable   | PECL         | libevent-dev
  ExtEvLoop        | stable   | PECL         | None         
  LibUvLoop        | unstable | Source       | libuv       
+ [ReactAdapter](https://amphp.org/react-adapter/) | stable | Composer | [see here](https://amphp.org/amp/event-loop/#implementations)
 
 Note: Requirements are OS system requirements, usually fulfilled with system package manager. 
 
