@@ -75,6 +75,7 @@ Categorized and sorted by name:
 ## Servers/Services 
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
 * [cboden/Ratchet](https://github.com/cboden/Ratchet) - WebSocket Server
+* [Nekland/Woketo](https://github.com/Nekland/Woketo) - WebSocket Server
 * [clue/psocksd](https://github.com/clue/psocksd) - Async PHP SOCKS server daemon
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
@@ -95,6 +96,7 @@ Categorized and sorted by name:
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
+* [Nekland/Woketo](https://github.com/Nekland/Woketo) - WebSocket Client
 
 ### Message Queues
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
