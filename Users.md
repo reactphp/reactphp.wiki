@@ -95,6 +95,7 @@ Categorized and sorted by name:
 * [clue/soap-react](https://github.com/clue/php-soap-react) - Async SOAP WebService client
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
+* [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
 
 ### Message Queues
