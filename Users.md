@@ -135,6 +135,5 @@ Categorized and sorted by name:
 * [eole-io/sandstone](https://github.com/eole-io/sandstone) - Silex RestApi with Websockets
 * [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
-* [sculpin](http://sculpin.io) - Static Site Generator
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
-
+* [sculpin](http://sculpin.io) - Static Site Generator
