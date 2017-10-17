@@ -33,7 +33,7 @@ Categorized and sorted by name:
 
 ## Coroutines
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
-* [recoil/recoil](https://github.com/recoilphp/recoil) - A generator-based coroutine kernel
+* [recoil/react](https://github.com/recoilphp/react) - A generator-based coroutine kernel
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
