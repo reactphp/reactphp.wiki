@@ -107,10 +107,8 @@ Categorized and sorted by name:
 * [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 
-
 ## Stream Utilities
 * [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
-* [clue/promise-stream-react](https://github.com/clue/php-promise-stream-react) - link between Promise-land and Stream-land
 * [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
 * [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
