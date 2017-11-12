@@ -119,6 +119,7 @@ Categorized and sorted by name:
 ## Promise Utilities
 * [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
 * [cubetools/react-settle-promise](https://github.com/EmchBerger/react-settle-promise) - Settle function for react/promise
+* [seregazhuk/react-promise-testing](https://github.com/seregazhuk/php-react-promise-testing) - Set of assertions for unit-testing promises
 
 ## Utilities
 * [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
