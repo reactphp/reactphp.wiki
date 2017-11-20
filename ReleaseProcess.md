@@ -27,6 +27,7 @@ This applies when tagging a new release.
 * `$ git tag -a vX.Y.Z` (annotated git tag)
 * `$ git push origin master vX.Y.Z`
 * Copy-paste the section from the `CHANGELOG.md` to the repositories' releases page (GitHub feature)
+* Trigger website rebuild so release shows up online instantly (https://github.com/reactphp/website/issues/24)
 
 ## Component checklist
 
