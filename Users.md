@@ -22,6 +22,7 @@ Categorized and sorted by name:
 ## Cache implementations
 * [WyriHaximus/react-cache-filesystem](https://github.com/wyrihaximus/reactphp-cache-filesystem)
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
+* [seregazhuk/php-react-cache-memcached](https://github.com/seregazhuk/php-react-cache-memcached)
 
 ## Child Process
 * [wyrihaximus/cpu-core-detector](https://github.com/WyriHaximus/php-cpu-core-detector) - Linux only detection of CPU core count
