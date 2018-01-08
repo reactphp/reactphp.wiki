@@ -44,6 +44,7 @@ Categorized and sorted by name:
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
 * [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
 * [wyrihaximus/react-guzzle-psr7](https://github.com/WyriHaximus/react-guzzle-psr7) - ReactPHP Handler for Guzzle 6.x
+* [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
 
 ## GUI
 * [clue/zenity-react](https://github.com/clue/php-zenity-react) - Build graphical desktop (GUI) applications in PHP
