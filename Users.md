@@ -36,6 +36,14 @@ Categorized and sorted by name:
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
 * [recoil/react](https://github.com/recoilphp/react) - A generator-based coroutine kernel
 
+## Databases
+* [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
+* [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
+* [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
+* [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
+* [seregazhuk/php-react-memcached](https://github.com/seregazhuk/php-react-memcached) - Asynchronous Memcached PHP Client
+* [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
+
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
 * [clue/buzz-react](https://github.com/clue/php-buzz-react) - Simple Promise-based HTTP client
@@ -78,7 +86,6 @@ Categorized and sorted by name:
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
 * [cboden/Ratchet](https://github.com/cboden/Ratchet) - WebSocket Server
 * [clue/psocksd](https://github.com/clue/psocksd) - Async PHP SOCKS server daemon
-* [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
 * [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
 * [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
 * [leproxy/leproxy](https://github.com/leproxy/leproxy) - LeProxy HTTP/SOCKS proxy server
@@ -89,7 +96,6 @@ Categorized and sorted by name:
 * [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
 
 ## Service Clients
-* [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
 * [clue/ami-react](https://github.com/clue/php-ami-react) - Event-driven access to the Asterisk Manager Interface (AMI)
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
 * [clue/docker-react](https://github.com/clue/php-docker-react) - Async/streaming Docker container API
@@ -98,16 +104,10 @@ Categorized and sorted by name:
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
-* [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
-* [seregazhuk/php-react-memcached](https://github.com/seregazhuk/php-react-memcached) - Asynchronous Memcached PHP Client
 
 ### Message Queues
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
-
-### Redis Clients
-* [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
-* [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 
 ## Stream Utilities
 * [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
