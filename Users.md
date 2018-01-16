@@ -40,6 +40,7 @@ Categorized and sorted by name:
 * [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
 * [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
+* [jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 * [seregazhuk/php-react-memcached](https://github.com/seregazhuk/php-react-memcached) - Asynchronous Memcached PHP Client
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
