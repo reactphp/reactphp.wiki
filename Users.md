@@ -108,6 +108,7 @@ Categorized and sorted by name:
 
 ### Message Queues
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
+* [clue/mq-react](https://github.com/clue/php-mq-react) - Mini Queue, the lightweight in-memory MQ
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 
 ## Stream Utilities
