@@ -13,7 +13,6 @@ Categorized and sorted by name:
 * [api-clients/weather-underground](https://github.com/php-api-clients/weather-underground) - Async first Weather Underground API client
 * [clue/packagist-api-react](https://github.com/clue/php-packagist-api-react) - Async access to packagist.org's HTTP API
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
-* [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asyncronous client for InfluxDB.
 
 ## Bitcoin
 * [bitwasp/bitcoin-p2p](https://github.com/Bit-Wasp/bitcoin-p2p-php) Bitcoin P2P network bindings
@@ -43,6 +42,7 @@ Categorized and sorted by name:
 * [jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
 * [seregazhuk/php-react-memcached](https://github.com/seregazhuk/php-react-memcached) - Asynchronous Memcached PHP Client
+* [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB.
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
 
 ## HTTP Clients
