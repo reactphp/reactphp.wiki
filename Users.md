@@ -106,16 +106,16 @@ Categorized and sorted by name:
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
 
-### Message Queues
+## Message Queues
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [clue/mq-react](https://github.com/clue/php-mq-react) - Mini Queue, the lightweight in-memory MQ
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 
 ## Stream Utilities
-* [clue/ndjson-react](https://github.com/clue/php-ndjson-react) - Streaming newline delimited JSON (NDJSON) parser
+* [clue/reactphp-ndjson](https://github.com/clue/reactphp-ndjson) - Streaming newline delimited JSON (NDJSON) parser and encoder
 * [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
 * [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
-* [clue/zlib-react](https://github.com/clue/php-zlib-react) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
+* [clue/reactphp-zlib](https://github.com/clue/reactphp-zlib) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
 * [wyrihaximus/react-stream-base64](https://github.com/WyriHaximus/reactphp-stream-base64) - Base64 encode or decode any readable or writable stream
 * [wyrihaximus/react-stream-hash](https://github.com/WyriHaximus/reactphp-stream-hash) - Hash any given readable or writable stream
 * [wyrihaximus/react-stream-json](https://github.com/WyriHaximus/reactphp-stream-json) - Incremental JSON stream
