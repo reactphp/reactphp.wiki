@@ -47,7 +47,7 @@ Categorized and sorted by name:
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
-* [clue/buzz-react](https://github.com/clue/php-buzz-react) - Simple Promise-based HTTP client
+* [clue/reactphp-buzz](https://github.com/clue/reactphp-buzz) - Simple PSR-7 Promise-based HTTP client
 * [khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client
 * [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
@@ -64,12 +64,13 @@ Categorized and sorted by name:
 
 ## Network Utilities
 * [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
-* [clue/http-proxy-react](https://github.com/clue/php-http-proxy-react) - Async HTTP CONNECT proxy server connector
+* [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
+* [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
 * [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
 * [clue/multicast-react](https://github.com/clue/php-multicast-react) - Event-driven multicast UDP messages
 * [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
-* [clue/socks-react](https://github.com/clue/php-socks-react) - Async SOCKS tunnel proxy client
+* [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client
 * [clue/ssdp-react](https://github.com/clue/php-ssdp-react) - UPnP's Simple Service Discovery Protocol (SSDP)
 * [clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)
 * [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware
@@ -121,7 +122,7 @@ Categorized and sorted by name:
 * [wyrihaximus/react-stream-json](https://github.com/WyriHaximus/reactphp-stream-json) - Incremental JSON stream
 
 ## Promise Utilities
-* [clue/block-react](https://github.com/clue/php-block-react) - Integrate async code with blocking code
+* [clue/reactphp-block](https://github.com/clue/reactphp-block) - Integrate async code with blocking code
 * [cubetools/react-settle-promise](https://github.com/EmchBerger/react-settle-promise) - Settle function for react/promise
 * [seregazhuk/react-promise-testing](https://github.com/seregazhuk/php-react-promise-testing) - Set of assertions for unit-testing promises
 
