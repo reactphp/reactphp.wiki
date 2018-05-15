@@ -64,13 +64,13 @@ Categorized and sorted by name:
 
 ## Network Utilities
 * [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
-* [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
-* [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
 * [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
 * [clue/multicast-react](https://github.com/clue/php-multicast-react) - Event-driven multicast UDP messages
-* [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
+* [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
+* [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
 * [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client
+* [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
 * [clue/ssdp-react](https://github.com/clue/php-ssdp-react) - UPnP's Simple Service Discovery Protocol (SSDP)
 * [clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)
 * [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware
@@ -80,11 +80,11 @@ Categorized and sorted by name:
 * [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
 
 ## Shell
+* [clue/reactphp-stdio-stdio](https://github.com/clue/reactphp-stdio) - Async command line interfaces (CLI)
 * [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
 * [clue/shell-react](https://github.com/clue/php-shell-react) - Async commands within any interactive shell command
-* [clue/stdio-react](https://github.com/clue/php-stdio-react) - Async console input & output
 
-## Servers/Services 
+## Servers/Services
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
 * [cboden/Ratchet](https://github.com/cboden/Ratchet) - WebSocket Server
 * [clue/psocksd](https://github.com/clue/psocksd) - Async PHP SOCKS server daemon
@@ -109,14 +109,14 @@ Categorized and sorted by name:
 
 ## Message Queues
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
-* [clue/mq-react](https://github.com/clue/php-mq-react) - Mini Queue, the lightweight in-memory MQ
+* [clue/reactphp-mq](https://github.com/clue/reactphp-mq) - Mini Queue, the lightweight in-memory MQ
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 
 ## Stream Utilities
 * [clue/reactphp-ndjson](https://github.com/clue/reactphp-ndjson) - Streaming newline delimited JSON (NDJSON) parser and encoder
-* [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
-* [clue/utf8-react](https://github.com/clue/php-utf8-react) - Streaming UTF-8 parser
+* [clue/reactphp-utf8](https://github.com/clue/reactphp-utf8) - Streaming UTF-8 parser
 * [clue/reactphp-zlib](https://github.com/clue/reactphp-zlib) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
+* [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
 * [wyrihaximus/react-stream-base64](https://github.com/WyriHaximus/reactphp-stream-base64) - Base64 encode or decode any readable or writable stream
 * [wyrihaximus/react-stream-hash](https://github.com/WyriHaximus/reactphp-stream-hash) - Hash any given readable or writable stream
 * [wyrihaximus/react-stream-json](https://github.com/WyriHaximus/reactphp-stream-json) - Incremental JSON stream
@@ -127,7 +127,7 @@ Categorized and sorted by name:
 * [seregazhuk/react-promise-testing](https://github.com/seregazhuk/php-react-promise-testing) - Set of assertions for unit-testing promises
 
 ## Utilities
-* [clue/term-react](https://github.com/clue/php-term-react) - Streaming terminal emulator
+* [clue/reactphp-term](https://github.com/clue/reactphp-term) - Streaming terminal emulator
 * [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
 * [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for ReactPHP
 * [Pulp-tool/pulp-cli](https://github.com/Pulp-tool/pulp-cli/) - Gulp inspired project build tool / asset pipeline
