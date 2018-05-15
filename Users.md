@@ -80,7 +80,7 @@ Categorized and sorted by name:
 * [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
 
 ## Shell
-* [clue/reactphp-stdio-stdio](https://github.com/clue/reactphp-stdio) - Async command line interfaces (CLI)
+* [clue/reactphp-stdio](https://github.com/clue/reactphp-stdio) - Async command line interfaces (CLI)
 * [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
 * [clue/shell-react](https://github.com/clue/php-shell-react) - Async commands within any interactive shell command
 
