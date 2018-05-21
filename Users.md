@@ -66,9 +66,9 @@ Categorized and sorted by name:
 * [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
 * [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
-* [clue/multicast-react](https://github.com/clue/php-multicast-react) - Event-driven multicast UDP messages
 * [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
 * [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
+* [clue/reactphp-multicast](https://github.com/clue/reactphp-multicast) - Event-driven multicast UDP messages
 * [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client
 * [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
 * [clue/ssdp-react](https://github.com/clue/php-ssdp-react) - UPnP's Simple Service Discovery Protocol (SSDP)
@@ -101,7 +101,7 @@ Categorized and sorted by name:
 * [clue/ami-react](https://github.com/clue/php-ami-react) - Event-driven access to the Asterisk Manager Interface (AMI)
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
 * [clue/docker-react](https://github.com/clue/php-docker-react) - Async/streaming Docker container API
-* [clue/quassel-react](https://github.com/clue/php-quassel-react) - Event-driven access to your Quassel IRC core
+* [clue/reactphp-quassel](https://github.com/clue/reactphp-quassel) - Event-driven access to your Quassel IRC core
 * [clue/soap-react](https://github.com/clue/php-soap-react) - Async SOAP WebService client
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
