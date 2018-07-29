@@ -65,13 +65,13 @@ Categorized and sorted by name:
 ## Network Utilities
 * [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
 * [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
-* [clue/mdns-react](https://github.com/clue/php-mdns-react) - Async multicast DNS (mDNS) resolver
 * [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
 * [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
+* [clue/reactphp-mdns](https://github.com/clue/reactphp-mdns) - Async multicast DNS (mDNS) resolver
 * [clue/reactphp-multicast](https://github.com/clue/reactphp-multicast) - Event-driven multicast UDP messages
 * [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client
+* [clue/reactphp-ssdp](https://github.com/clue/reactphp-ssdp) - UPnP's Simple Service Discovery Protocol (SSDP)
 * [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
-* [clue/ssdp-react](https://github.com/clue/php-ssdp-react) - UPnP's Simple Service Discovery Protocol (SSDP)
 * [clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)
 * [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware
 * [rithis-archive/find-your-domain](https://github.com/rithis-archive/find-your-domain) - Domain name finder
