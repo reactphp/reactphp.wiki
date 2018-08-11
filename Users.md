@@ -145,3 +145,4 @@ Categorized and sorted by name:
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
+* [Apisearch](http://apisearch.io) - Search service based on ReactPHP
