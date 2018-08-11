@@ -138,6 +138,7 @@ Categorized and sorted by name:
 * [wyrihaximus/react-event-loop-inspector-f42-bunny](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42-bunny) - `wyrihaximus/react-event-loop-inspector-f42-bunny` bindings for Bunny
 
 ## Misc
+* [apisearch](http://apisearch.io) - Search service based on ReactPHP
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [dpovshed/octopus](https://github.com/dpovshed/octopus) - Sitemap.xml checker
 * [eole-io/sandstone](https://github.com/eole-io/sandstone) - Silex RestApi with Websockets
@@ -145,4 +146,3 @@ Categorized and sorted by name:
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
-* [Apisearch](http://apisearch.io) - Search service based on ReactPHP
