@@ -113,6 +113,7 @@ Categorized and sorted by name:
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 
 ## Stream Utilities
+* [clue/reactphp-csv](https://github.com/clue/reactphp-csv) - Streaming CSV (Comma-Separated Values) parser and encoder
 * [clue/reactphp-flux](https://github.com/clue/reactphp-flux) - Stream processor to concurrently do many things at once
 * [clue/reactphp-ndjson](https://github.com/clue/reactphp-ndjson) - Streaming newline delimited JSON (NDJSON) parser and encoder
 * [clue/reactphp-utf8](https://github.com/clue/reactphp-utf8) - Streaming UTF-8 parser
