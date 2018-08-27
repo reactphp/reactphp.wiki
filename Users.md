@@ -13,6 +13,7 @@ Categorized and sorted by name:
 * [api-clients/weather-underground](https://github.com/php-api-clients/weather-underground) - Async first Weather Underground API client
 * [clue/packagist-api-react](https://github.com/clue/php-packagist-api-react) - Async access to packagist.org's HTTP API
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
+* [api-client-darsky/darksky-client](https://github.com/jorgik1/darksky-client)
 
 ## Bitcoin
 * [bitwasp/bitcoin-p2p](https://github.com/Bit-Wasp/bitcoin-p2p-php) Bitcoin P2P network bindings
