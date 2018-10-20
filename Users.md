@@ -148,3 +148,4 @@ Categorized and sorted by name:
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
+* [mini-httpd](https://github.com/phpbg/mini-httpd) - Small http server framework
