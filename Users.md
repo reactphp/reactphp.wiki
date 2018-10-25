@@ -149,3 +149,4 @@ Categorized and sorted by name:
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
 * [mini-httpd](https://github.com/phpbg/mini-httpd) - Small http server framework
+* [charlottedunois/phoebe](https://github.com/CharlotteDunois/Phoebe) - Pthreads pool manager with messaging
