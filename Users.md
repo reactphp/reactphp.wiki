@@ -38,7 +38,7 @@ Categorized and sorted by name:
 
 ## Databases
 * [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
-* [clue/redis-react](https://github.com/clue/php-redis-react) - Async redis client implementation in PHP
+* [clue/reactphp-redis](https://github.com/clue/reactphp-redis) - Async redis client implementation in PHP
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
 * [jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
@@ -103,7 +103,7 @@ Categorized and sorted by name:
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
 * [clue/docker-react](https://github.com/clue/php-docker-react) - Async/streaming Docker container API
 * [clue/reactphp-quassel](https://github.com/clue/reactphp-quassel) - Event-driven access to your Quassel IRC core
-* [clue/soap-react](https://github.com/clue/php-soap-react) - Async SOAP WebService client
+* [clue/reactphp-soap](https://github.com/clue/reactphp-soap) - Async SOAP WebService client
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
