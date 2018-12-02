@@ -97,6 +97,8 @@ Categorized and sorted by name:
 * [php-pm/php-pm](https://github.com/php-pm/php-pm) - CLI process manager for Request-Response PHP Applications
 * [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
 * [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
+* [phpbg/mini-httpd](https://github.com/phpbg/mini-httpd) - Small HTTP server framework
+* [phpbg/rtsp](https://github.com/phpbg/rtsp) - Basic RTSP 1.0 server built on top of react
 
 ## Service Clients
 * [clue/ami-react](https://github.com/clue/php-ami-react) - Event-driven access to the Asterisk Manager Interface (AMI)
@@ -148,5 +150,4 @@ Categorized and sorted by name:
 * [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
-* [mini-httpd](https://github.com/phpbg/mini-httpd) - Small http server framework
 * [charlottedunois/phoebe](https://github.com/CharlotteDunois/Phoebe) - Pthreads pool manager with messaging
