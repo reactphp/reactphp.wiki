@@ -70,8 +70,9 @@ Categorized and sorted by name:
 * [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
 * [clue/reactphp-mdns](https://github.com/clue/reactphp-mdns) - Async multicast DNS (mDNS) resolver
 * [clue/reactphp-multicast](https://github.com/clue/reactphp-multicast) - Event-driven multicast UDP messages
-* [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client
+* [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client and server
 * [clue/reactphp-ssdp](https://github.com/clue/reactphp-ssdp) - UPnP's Simple Service Discovery Protocol (SSDP)
+* [clue/reactphp-ssh-proxy](https://github.com/clue/reactphp-ssh-proxy) - Async SSH proxy server connector
 * [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
 * [clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)
 * [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware
