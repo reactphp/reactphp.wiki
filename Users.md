@@ -1,8 +1,6 @@
-This is a non-exhaustive list of third-party projects using ReactPHP.
+This is a non-exhaustive list of third-party projects using ReactPHP, categorized and sorted by name.
 
-You've created a new component, library or application built on top of ReactPHP? Awesome! Let the world know and add it to this list :). A list of middleware for `react/http` is available in the [HTTP wiki](https://github.com/reactphp/http/wiki/Middleware).
-
-Categorized and sorted by name:
+You've created a new component, library or application built on top of ReactPHP? Awesome! Let the world know and add it to this list :)
 
 ## API Clients
 * [api-clients/github](https://github.com/php-api-clients/github) - Async first Github API client
@@ -54,6 +52,9 @@ Categorized and sorted by name:
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
 * [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
 * [wyrihaximus/react-guzzle-psr7](https://github.com/WyriHaximus/react-guzzle-psr7) - ReactPHP Handler for Guzzle 6.x
+
+## HTTP Middleware
+A list of middleware for `react/http` is available in the [HTTP wiki](https://github.com/reactphp/http/wiki/Middleware).
 
 ## GUI
 * [clue/zenity-react](https://github.com/clue/php-zenity-react) - Build graphical desktop (GUI) applications in PHP
