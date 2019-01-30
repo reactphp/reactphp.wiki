@@ -153,3 +153,4 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
 * [charlottedunois/phoebe](https://github.com/CharlotteDunois/Phoebe) - Pthreads pool manager with messaging
+* [phpbg/watchtv](https://github.com/phpbg/watchtv) - Watch TV (IP TV server made with react php)
