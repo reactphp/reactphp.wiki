@@ -52,6 +52,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
 * [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
 * [wyrihaximus/react-guzzle-psr7](https://github.com/WyriHaximus/react-guzzle-psr7) - ReactPHP Handler for Guzzle 6.x
+* [shuchkin/react-http-client](https://github.com/shuchkin/react-http-client) - Simple ReactPHP HTTP client
 
 ## HTTP Middleware
 A list of middleware for `react/http` is available in the [HTTP wiki](https://github.com/reactphp/http/wiki/Middleware).
@@ -111,6 +112,7 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
 * [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
 * [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
+* [shuchkin/react-smtp-client](https://github.com/shuchkin/react-smtp-client) - SMTP client to send a simple email
 
 ## Message Queues
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
