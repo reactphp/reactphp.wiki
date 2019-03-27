@@ -133,7 +133,7 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 
 ## Promise Utilities
 * [clue/reactphp-block](https://github.com/clue/reactphp-block) - Integrate async code with blocking code
-* [esroyo/reactphp-block-settle](https://gitlab.expoteca.com/esroyo/reactphp-block-settle) - Integrate async code with blocking code (Promise\settle functionality)
+* [esroyo/reactphp-block-settle](https://gitlab.expoteca.com/esroyo/reactphp-block-settle) - Integrate async code with blocking code (settle functionality)
 * [cubetools/react-settle-promise](https://github.com/EmchBerger/react-settle-promise) - Settle function for react/promise
 * [seregazhuk/react-promise-testing](https://github.com/seregazhuk/php-react-promise-testing) - Set of assertions for unit-testing promises
 
