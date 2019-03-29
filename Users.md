@@ -145,6 +145,7 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [wyrihaximus/react-event-loop-inspector](https://github.com/WyriHaximus/reactphp-event-loop-inspector) - Inspect what is going on inside the event-loop
 * [wyrihaximus/react-event-loop-inspector-f42](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42) - Keep an eye on how much IO data is going through streams
 * [wyrihaximus/react-event-loop-inspector-f42-bunny](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42-bunny) - `wyrihaximus/react-event-loop-inspector-f42-bunny` bindings for Bunny
+* [esroyo/backoff-async](https://gitlab.expoteca.com/esroyo/php-backoff-async) - Retry functionality with multiple backoff strategies
 
 ## Misc
 * [apisearch](http://apisearch.io) - Search service based on ReactPHP
