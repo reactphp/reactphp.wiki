@@ -37,6 +37,7 @@ You've created a new component, library or application built on top of ReactPHP?
 ## Databases
 * [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
 * [clue/reactphp-redis](https://github.com/clue/reactphp-redis) - Async redis client implementation in PHP
+* [clue/reactphp-sqlite](https://github.com/clue/reactphp-sqlite) - Async SQLite database process wrapper
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
 * [jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
