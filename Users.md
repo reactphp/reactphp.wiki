@@ -35,7 +35,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [recoil/react](https://github.com/recoilphp/react) - A generator-based coroutine kernel
 
 ## Databases
-* [bixuehujin/reactphp-mysql](https://github.com/bixuehujin/reactphp-mysql) - Asynchronous MySQL client
+* [friends-of-reactphp/reactphp-mysql](https://github.com/friends-of-reactphp/mysql) - Asynchronous MySQL client
 * [clue/reactphp-redis](https://github.com/clue/reactphp-redis) - Async redis client implementation in PHP
 * [clue/reactphp-sqlite](https://github.com/clue/reactphp-sqlite) - Async SQLite database process wrapper
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
@@ -45,6 +45,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB.
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
 * [tonix-tuft/reactphp-mysql-decorator](https://github.com/tonix-tuft/reactphp-mysql-decorator) - A decorator of the ReactPHP MySQL connection interface which augments its behaviour, e.g. providing binding of associative parameters
+* [plasma/driver-mysql](https://github.com/PlasmaPHP/driver-mysql) - An asynchronous MySQL/MariaDB driver for the Plasma (data access) database abstraction layer, with support for Prepared Statements and Cursors.
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
