@@ -9,7 +9,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [api-clients/travis](https://github.com/php-api-clients/travis) - Async first TravisCI API client
 * [api-clients/twitter](https://github.com/php-api-clients/twitter) - Async first Twitter API client
 * [api-clients/weather-underground](https://github.com/php-api-clients/weather-underground) - Async first Weather Underground API client
-* [clue/packagist-api-react](https://github.com/clue/php-packagist-api-react) - Async access to packagist.org's HTTP API
+* [clue/reactphp-packagist-api](https://github.com/clue/reactphp-packagist-api) - Async access to packagist.org's HTTP API
 * [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
 * [api-client-darsky/darksky-client](https://github.com/jorgik1/darksky-client)
 
@@ -61,7 +61,7 @@ You've created a new component, library or application built on top of ReactPHP?
 A list of middleware for `react/http` is available in the [HTTP wiki](https://github.com/reactphp/http/wiki/Middleware).
 
 ## GUI
-* [clue/zenity-react](https://github.com/clue/php-zenity-react) - Build graphical desktop (GUI) applications in PHP
+* [clue/reactphp-zenity](https://github.com/clue/reactphp-zenity) - Build graphical desktop (GUI) applications in PHP
 
 ## Logging
 * [wyrihaximus/react-child-process-psr-3](https://github.com/WyriHaximus/reactphp-child-process-psr-3) - Wrap monolog inside a child process and present it as PSR-3 logger
@@ -87,9 +87,9 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
 
 ## Shell
+* [clue/reactphp-shell](https://github.com/clue/reactphp-shell) - Async commands within any interactive shell command
 * [clue/reactphp-stdio](https://github.com/clue/reactphp-stdio) - Async command line interfaces (CLI)
 * [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
-* [clue/shell-react](https://github.com/clue/php-shell-react) - Async commands within any interactive shell command
 
 ## Servers/Services
 * [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
@@ -107,9 +107,9 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [phpbg/rtsp](https://github.com/phpbg/rtsp) - Basic RTSP 1.0 server built on top of react
 
 ## Service Clients
-* [clue/ami-react](https://github.com/clue/php-ami-react) - Event-driven access to the Asterisk Manager Interface (AMI)
+* [clue/reactphp-ami](https://github.com/clue/reactphp-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
 * [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
-* [clue/docker-react](https://github.com/clue/php-docker-react) - Async/streaming Docker container API
+* [clue/reactphp-docker](https://github.com/clue/reactphp-docker) - Async/streaming Docker container API
 * [clue/reactphp-quassel](https://github.com/clue/reactphp-quassel) - Event-driven access to your Quassel IRC core
 * [clue/reactphp-soap](https://github.com/clue/reactphp-soap) - Async SOAP WebService client
 * [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
@@ -126,9 +126,9 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [clue/reactphp-csv](https://github.com/clue/reactphp-csv) - Streaming CSV (Comma-Separated Values) parser and encoder
 * [clue/reactphp-flux](https://github.com/clue/reactphp-flux) - Stream processor to concurrently do many things at once
 * [clue/reactphp-ndjson](https://github.com/clue/reactphp-ndjson) - Streaming newline delimited JSON (NDJSON) parser and encoder
+* [clue/reactphp-tar](https://github.com/clue/reactphp-tar) - Streaming TAR file format decoder
 * [clue/reactphp-utf8](https://github.com/clue/reactphp-utf8) - Streaming UTF-8 parser
 * [clue/reactphp-zlib](https://github.com/clue/reactphp-zlib) - Streaming ZLIB/DEFLATE/GZIP (de)compressor
-* [clue/tar-react](https://github.com/clue/php-tar-react) - Streaming TAR file format decoder
 * [wyrihaximus/react-stream-base64](https://github.com/WyriHaximus/reactphp-stream-base64) - Base64 encode or decode any readable or writable stream
 * [wyrihaximus/react-stream-hash](https://github.com/WyriHaximus/reactphp-stream-hash) - Hash any given readable or writable stream
 * [wyrihaximus/react-stream-json](https://github.com/WyriHaximus/reactphp-stream-json) - Incremental JSON stream
