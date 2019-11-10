@@ -45,7 +45,6 @@ You've created a new component, library or application built on top of ReactPHP?
 * [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB.
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
 * [tonix-tuft/reactphp-mysql-decorator](https://github.com/tonix-tuft/reactphp-mysql-decorator) - A decorator of the ReactPHP MySQL connection interface which augments its behaviour, e.g. providing binding of associative parameters
-* [plasma/driver-mysql](https://github.com/PlasmaPHP/driver-mysql) - An asynchronous MySQL/MariaDB driver for the Plasma (data access) database abstraction layer, with support for Prepared Statements and Cursors.
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
