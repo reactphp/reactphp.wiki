@@ -21,7 +21,7 @@ This applies when tagging a new release.
 * close milestone on GitHub
 * make sure `CHANGELOG.md` is complete
   * each item should have ticket number for reference and author for attribution noted
-  * You can optionally use this simple script to format all PRs attached to a milestone: https://gist.github.com/clue/a0aa77ec6f364ee8e6412613a6c27ebf#file-milestone2release-php-L6
+  * You can optionally use this simple script to format all PRs attached to a milestone: https://gist.github.com/clue/a0aa77ec6f364ee8e6412613a6c27ebf
   * set `CHANGELOG.md` release date in stone
 * If applicable, update `README.md` to include new release tag
 * `$ git commit`
