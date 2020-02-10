@@ -134,6 +134,7 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [rakdar/reactphp-csv](https://github.com/Rakdar/reactphp-csv) - CSV reader and writer (using php-internal ```fputcsv()``` & ```fgetcsv()```)
 
 ## Promise Utilities
+* [choval/async](https://github.com/choval/async) - A library to ease handling promises in ReactPHP (use yield like await)
 * [clue/reactphp-block](https://github.com/clue/reactphp-block) - Integrate async code with blocking code
 * [esroyo/reactphp-block-settle](https://gitlab.expoteca.com/esroyo/reactphp-block-settle) - Integrate async code with blocking code (settle functionality)
 * [cubetools/react-settle-promise](https://github.com/EmchBerger/react-settle-promise) - Settle function for react/promise
