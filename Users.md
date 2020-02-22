@@ -29,6 +29,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [wyrihaximus/react-child-process-promise](https://github.com/WyriHaximus/reactphp-child-process-promise) - Run a child process and return the output via a promise
 * [wyrihaximus/react-child-process-promise-closure](https://github.com/WyriHaximus/reactphp-child-process-promise-closure) - Run a closure in a child process and return the result via a promise
 * [wyrihaximus/react-child-process-pool](https://github.com/WyriHaximus/reactphp-child-process-pool) - Pool child processes, based on `wyrihaximus/react-child-process-messenger`
+* [andromeda/react-libuv-process](https://github.com/AndromedaGalaxy/reactphp-libuv-process) - Libuv Child Processes (current alternative to react/child-process for Windows and/or libuv-fans)
 
 ## Coroutines
 * [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
@@ -161,3 +162,4 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [sculpin](http://sculpin.io) - Static Site Generator
 * [phpbg/watchtv](https://github.com/phpbg/watchtv) - Watch TV (IP TV server made with react php)
 * [maliknaik16/crimson](https://github.com/maliknaik16/crimson) - Handles HTTP request in a clean way.
+* [andromeda/react-libuv-filesystem](https://github.com/AndromedaGalaxy/reactphp-libuv-filesystem) - Libuv filesystem adapter and watcher for `react/filesystem`
