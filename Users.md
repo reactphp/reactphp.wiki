@@ -42,6 +42,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
 * [jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client
 * [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
+* [rask/caphpe](https://github.com/rask/caphpe) - An experimental volatile key-value storage written in PHP
 * [seregazhuk/php-react-memcached](https://github.com/seregazhuk/php-react-memcached) - Asynchronous Memcached PHP Client
 * [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB.
 * [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
