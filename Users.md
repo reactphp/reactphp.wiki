@@ -165,3 +165,6 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [phpbg/watchtv](https://github.com/phpbg/watchtv) - Watch TV (IP TV server made with react php)
 * [maliknaik16/crimson](https://github.com/maliknaik16/crimson) - Handles HTTP request in a clean way.
 * [andromeda/react-libuv-filesystem](https://github.com/AndromedaGalaxy/reactphp-libuv-filesystem) - Libuv filesystem adapter and watcher for `react/filesystem`
+
+## ChatBot
+* [badfarm/zanzara](https://github.com/badfarm/zanzara) - Asynchronous PHP Telegram Bot Framework
