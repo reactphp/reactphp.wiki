@@ -22,6 +22,9 @@ You've created a new component, library or application built on top of ReactPHP?
 * [WyriHaximus/react-cache-filesystem](https://github.com/wyrihaximus/reactphp-cache-filesystem)
 * [WyriHaximus/react-cache-redis](https://github.com/wyrihaximus/reactphp-cache-redis)
 
+## ChatBot
+* [badfarm/zanzara](https://github.com/badfarm/zanzara) - Asynchronous PHP Telegram Bot Framework
+
 ## Child Process
 * [wyrihaximus/cpu-core-detector](https://github.com/WyriHaximus/php-cpu-core-detector) - Linux only detection of CPU core count
 * [wyrihaximus/react-child-process-messenger](https://github.com/WyriHaximus/reactphp-child-process-messenger) - RPC based child process messenger
@@ -165,6 +168,3 @@ A list of middleware for `react/http` is available in the [HTTP wiki](https://gi
 * [phpbg/watchtv](https://github.com/phpbg/watchtv) - Watch TV (IP TV server made with react php)
 * [maliknaik16/crimson](https://github.com/maliknaik16/crimson) - Handles HTTP request in a clean way.
 * [andromeda/react-libuv-filesystem](https://github.com/AndromedaGalaxy/reactphp-libuv-filesystem) - Libuv filesystem adapter and watcher for `react/filesystem`
-
-## ChatBot
-* [badfarm/zanzara](https://github.com/badfarm/zanzara) - Asynchronous PHP Telegram Bot Framework
