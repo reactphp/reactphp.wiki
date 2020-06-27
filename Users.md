@@ -62,7 +62,17 @@ You've created a new component, library or application built on top of ReactPHP?
 * [shuchkin/react-http-client](https://github.com/shuchkin/react-http-client) - Simple ReactPHP HTTP client
 
 ## HTTP Middleware
-A list of middleware for `react/http` is available in the [HTTP wiki](https://github.com/reactphp/http/wiki/Middleware).
+* [`christoph-kluge/reactphp-http-cors-middleware`](https://github.com/christoph-kluge/reactphp-http-cors-middleware) - Add the ability to handle CORS
+* [`christoph-kluge/reactphp-http-response-compression-middleware`](https://github.com/christoph-kluge/reactphp-http-response-compression-middleware) - Add default (gzip, deflate) and customisable compressions algos to the response
+* [`for/http-middleware-psr15-adapter`](https://github.com/friends-of-reactphp/http-middleware-psr15-adapter) - PSR-15 middleware adapter
+* [`wyrihaximus/react-http-middleware-clear-body`](https://github.com/WyriHaximus/reactphp-http-middleware-clear-body) - Middleware that removes the raw body from the request
+* [`wyrihaximus/react-http-middleware-custom-request-body-parsers`](https://github.com/WyriHaximus/reactphp-http-middleware-custom-request-body-parsers) - Custom request body parsers middleware
+* [`wyrihaximus/react-http-middleware-html-compress`](https://github.com/WyriHaximus/reactphp-http-middleware-html-compress) - Middleware that compresses HTML response bodies
+* [`wyrihaximus/react-http-middleware-response-cache`](https://github.com/WyriHaximus/reactphp-http-middleware-response-cache) - Response caching middleware
+* [`wyrihaximus/react-http-middleware-session`](https://github.com/wyrihaximus/reactphp-http-middleware-session) - Session handling middleware
+* [`wyrihaximus/react-http-middleware-webroot-preload`](https://github.com/WyriHaximus/reactphp-http-middleware-webroot-preload) - Serve static files from a webroot
+* [`wyrihaximus/react-http-middleware-with-headers`](https://github.com/WyriHaximus/reactphp-http-middleware-with-headers) - Add headers to responses, for example overwrite the default `X-Powered-By`.
+* [`voryx/websocketmiddleware`](https://github.com/voryx/WebSocketMiddleware) - WebSocket middleware
 
 ## GUI
 * [clue/reactphp-zenity](https://github.com/clue/reactphp-zenity) - Build graphical desktop (GUI) applications in PHP
