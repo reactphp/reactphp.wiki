@@ -24,6 +24,7 @@ You've created a new component, library or application built on top of ReactPHP?
 
 ## ChatBot
 * [badfarm/zanzara](https://github.com/badfarm/zanzara) - Asynchronous PHP Telegram Bot Framework
+* [fingerguns83/PHPTwitchBot](https://github.com/fingerguns83/PHPTwitchBot) - Customizable Twitch Chat Bot
 
 ## Child Process
 * [wyrihaximus/cpu-core-detector](https://github.com/WyriHaximus/php-cpu-core-detector) - Linux only detection of CPU core count
