@@ -9,9 +9,10 @@ You've created a new component, library or application built on top of ReactPHP?
 * [api-clients/travis](https://github.com/php-api-clients/travis) - Async first TravisCI API client
 * [api-clients/twitter](https://github.com/php-api-clients/twitter) - Async first Twitter API client
 * [api-clients/weather-underground](https://github.com/php-api-clients/weather-underground) - Async first Weather Underground API client
-* [clue/reactphp-packagist-api](https://github.com/clue/reactphp-packagist-api) - Async access to packagist.org's HTTP API
-* [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
 * [api-client-darsky/darksky-client](https://github.com/jorgik1/darksky-client)
+* [clue/reactphp-packagist-api](https://github.com/clue/reactphp-packagist-api) - Async access to packagist.org's HTTP API
+* [itnelo/reactphp-webdriver](https://github.com/itnelo/reactphp-webdriver) - Async Selenium WebDriver (Grid API client)
+* [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
 
 ## Bitcoin
 * [bitwasp/bitcoin-p2p](https://github.com/Bit-Wasp/bitcoin-p2p-php) Bitcoin P2P network bindings
