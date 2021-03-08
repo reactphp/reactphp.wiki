@@ -181,3 +181,4 @@ You've created a new component, library or application built on top of ReactPHP?
 * [phpbg/watchtv](https://github.com/phpbg/watchtv) - Watch TV (IP TV server made with react php)
 * [maliknaik16/crimson](https://github.com/maliknaik16/crimson) - Handles HTTP request in a clean way.
 * [andromeda/react-libuv-filesystem](https://github.com/AndromedaGalaxy/reactphp-libuv-filesystem) - Libuv filesystem adapter and watcher for `react/filesystem`
+* [nivpenso/react-file-watcher](https://github.com/nivpenso/react-file-watcher) - An filewatcher abstraction based on reactphp implementing the extensions interfaces.
