@@ -169,6 +169,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [wyrihaximus/react-event-loop-inspector-f42-bunny](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42-bunny) - `wyrihaximus/react-event-loop-inspector-f42-bunny` bindings for Bunny
 * [esroyo/backoff-async](https://gitlab.expoteca.com/esroyo/php-backoff-async) - Retry functionality with multiple backoff strategies
 * [rtckit/react-redlock](https://github.com/rtckit/reactphp-redlock) - Asynchronous distributed locks powered by ReactPHP and Redis
+* [skydiablo/sky-ttl-list](https://github.com/skydiablo/SkyTtlList) - Array Interface with TTL for every element
 
 ## Misc
 * [apisearch](http://apisearch.io) - Search service based on ReactPHP
