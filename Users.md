@@ -12,7 +12,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [api-client-darsky/darksky-client](https://github.com/jorgik1/darksky-client)
 * [clue/reactphp-packagist-api](https://github.com/clue/reactphp-packagist-api) - Async access to packagist.org's HTTP API
 * [itnelo/reactphp-webdriver](https://github.com/itnelo/reactphp-webdriver) - Async Selenium WebDriver (Grid API client)
-* [markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)
+* ~~[markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)~~
 * [team-reflex/discord-php](https://github.com/discord-php/DiscordPHP) - Async HTTP and websocket API client for Discord
 
 ## Bitcoin
@@ -38,30 +38,30 @@ You've created a new component, library or application built on top of ReactPHP?
 * [andromeda/react-libuv-process](https://github.com/AndromedaGalaxy/reactphp-libuv-process) - Libuv Child Processes (current alternative to react/child-process for Windows and/or libuv-fans)
 
 ## Coroutines
-* [mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)
+* ~~[mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)~~
 * [recoil/react](https://github.com/recoilphp/react) - A generator-based coroutine kernel
 
 ## Databases
 * [friends-of-reactphp/reactphp-mysql](https://github.com/friends-of-reactphp/mysql) - Asynchronous MySQL client
 * [clue/reactphp-redis](https://github.com/clue/reactphp-redis) - Async redis client implementation in PHP
 * [clue/reactphp-sqlite](https://github.com/clue/reactphp-sqlite) - Async SQLite database process wrapper
-* [clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP
-* [jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client
-* [nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client
+* ~~[clue/redis-server](https://github.com/clue/php-redis-server) - A redis server implementation in pure PHP~~
+* ~~[jmikola/react-mongodb](https://github.com/jmikola/react-mongodb) - Asynchronous MongoDB client~~
+* ~~[nrk/predis-async](https://github.com/nrk/predis-async) - Redis Client~~
 * [rask/caphpe](https://github.com/rask/caphpe) - An experimental volatile key-value storage written in PHP
 * [seregazhuk/php-react-memcached](https://github.com/seregazhuk/php-react-memcached) - Asynchronous Memcached PHP Client
-* [stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB.
-* [tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library
+* ~~[stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB~~
+* ~~[tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library~~
 * [tonix-tuft/reactphp-mysql-decorator](https://github.com/tonix-tuft/reactphp-mysql-decorator) - A decorator of the ReactPHP MySQL connection interface which augments its behaviour, e.g. providing binding of associative parameters
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
-* [clue/reactphp-buzz](https://github.com/clue/reactphp-buzz) - Simple PSR-7 Promise-based HTTP client
-* [khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client
+* ~~[clue/reactphp-buzz](https://github.com/clue/reactphp-buzz) - Simple PSR-7 Promise-based HTTP client~~
+* ~~[khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client~~
 * [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
-* [wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x
-* [wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)
-* [wyrihaximus/react-guzzle-psr7](https://github.com/WyriHaximus/react-guzzle-psr7) - ReactPHP Handler for Guzzle 6.x
+* ~~[wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x~~
+* ~~[wyrihaximus/react-guzzle-ring](https://github.com/WyriHaximus/ReactGuzzleRing) - ReactPHP Handler for Guzzle 5.x (RingPHP)~~
+* ~~[wyrihaximus/react-guzzle-psr7](https://github.com/WyriHaximus/react-guzzle-psr7) - ReactPHP Handler for Guzzle 6.x~~
 * [shuchkin/react-http-client](https://github.com/shuchkin/react-http-client) - Simple ReactPHP HTTP client
 
 ## HTTP Middleware
@@ -87,7 +87,7 @@ You've created a new component, library or application built on top of ReactPHP?
 
 ## Network Utilities
 * [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
-* [clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)
+* ~~[clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)~~
 * [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
 * [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
 * [clue/reactphp-mdns](https://github.com/clue/reactphp-mdns) - Async multicast DNS (mDNS) resolver
@@ -95,43 +95,43 @@ You've created a new component, library or application built on top of ReactPHP?
 * [clue/reactphp-socks](https://github.com/clue/reactphp-socks) - Async SOCKS tunnel proxy client and server
 * [clue/reactphp-ssdp](https://github.com/clue/reactphp-ssdp) - UPnP's Simple Service Discovery Protocol (SSDP)
 * [clue/reactphp-ssh-proxy](https://github.com/clue/reactphp-ssh-proxy) - Async SSH proxy server connector
-* [clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)
-* [clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)
-* [maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware
-* [rithis-archive/find-your-domain](https://github.com/rithis-archive/find-your-domain) - Domain name finder
-* [RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)
-* [tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications
-* [umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker
+* ~~[clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)~~
+* ~~[clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)~~
+* ~~[maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware~~
+* ~~[rithis-archive/find-your-domain](https://github.com/rithis-archive/find-your-domain) - Domain name finder~~
+* ~~[RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)~~
+* ~~[tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications~~
+* ~~[umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker~~
 
 ## Shell
 * [clue/reactphp-shell](https://github.com/clue/reactphp-shell) - Async commands within any interactive shell command
 * [clue/reactphp-stdio](https://github.com/clue/reactphp-stdio) - Async command line interfaces (CLI)
-* [clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension
+* ~~[clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension~~
 
 ## Servers/Services
-* [bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol
+* ~~[bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol~~
 * [cboden/Ratchet](https://github.com/cboden/Ratchet) - WebSocket Server
-* [clue/psocksd](https://github.com/clue/psocksd) - Async PHP SOCKS server daemon
-* [clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server
-* [evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)
+* ~~[clue/psocksd](https://github.com/clue/psocksd) - Async PHP SOCKS server daemon~~
+* ~~[clue/socks-server](https://github.com/clue/php-socks-server) - Async SOCKS tunnel proxy server~~
+* ~~[evan108108/react-mongrel2](https://github.com/evan108108/React-Mongrel2)~~
 * [leproxy/leproxy](https://github.com/leproxy/leproxy) - LeProxy HTTP/SOCKS proxy server
 * [Nekland/Woketo](https://github.com/Nekland/Woketo) - WebSocket Server
-* [phergie](http://phergie.org) - IRC Bot
+* ~~[phergie](http://phergie.org) - IRC Bot~~
 * [php-pm/php-pm](https://github.com/php-pm/php-pm) - CLI process manager for Request-Response PHP Applications
-* [sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.
-* [wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP
+* ~~[sam-it/react-smtp](https://github.com/SAM-IT/react-smtp) - SMTP Server that uses PSR-7 interface to model email messages.~~
+* ~~[wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP~~
 * [phpbg/mini-httpd](https://github.com/phpbg/mini-httpd) - Small HTTP server framework
 * [phpbg/rtsp](https://github.com/phpbg/rtsp) - Basic RTSP 1.0 server built on top of react
 * [skydiablo/skyradius](https://github.com/skydiablo/SkyRadius) - RADIUS server & client Framework
 
 ## Service Clients
 * [clue/reactphp-ami](https://github.com/clue/reactphp-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
-* [clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell
+* ~~[clue/bitbake-react](https://github.com/clue/php-bitbake-react) - Async access to your bitbake build shell~~
 * [clue/reactphp-docker](https://github.com/clue/reactphp-docker) - Async/streaming Docker container API
 * [clue/reactphp-quassel](https://github.com/clue/reactphp-quassel) - Event-driven access to your Quassel IRC core
 * [clue/reactphp-soap](https://github.com/clue/reactphp-soap) - Async SOAP WebService client
-* [clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box
-* [clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web
+* ~~[clue/solusvm-api-react](https://github.com/clue/php-solusvm-api-react) - Use the SolusVM API to manage your VPS box~~
+* ~~[clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web~~
 * [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
 * [shuchkin/react-smtp-client](https://github.com/shuchkin/react-smtp-client) - SMTP client to send a simple email
 
@@ -161,8 +161,8 @@ You've created a new component, library or application built on top of ReactPHP?
 
 ## Utilities
 * [clue/reactphp-term](https://github.com/clue/reactphp-term) - Streaming terminal emulator
-* [mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)
-* [mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for ReactPHP
+* ~~[mkraemer/react-inotify](https://github.com/mkraemer/react-inotify)~~
+* ~~[mkraemer/react-pcntl](https://github.com/mkraemer/react-pcntl) - Basic PCNTL bindings for ReactPHP~~
 * [Pulp-tool/pulp-cli](https://github.com/Pulp-tool/pulp-cli/) - Gulp inspired project build tool / asset pipeline
 * [wyrihaximus/react-event-loop-inspector](https://github.com/WyriHaximus/reactphp-event-loop-inspector) - Inspect what is going on inside the event-loop
 * [wyrihaximus/react-event-loop-inspector-f42](https://github.com/WyriHaximus/reactphp-event-loop-inspector-f42) - Keep an eye on how much IO data is going through streams
@@ -176,8 +176,8 @@ You've created a new component, library or application built on top of ReactPHP?
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [dpovshed/octopus](https://github.com/dpovshed/octopus) - Sitemap.xml checker
 * [eole-io/sandstone](https://github.com/eole-io/sandstone) - Silex RestApi with Websockets
-* [ianbarber/eep-php](https://github.com/ianbarber/eep-php)
-* [jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone
+* ~~[ianbarber/eep-php](https://github.com/ianbarber/eep-php)~~
+* ~~[jolicode/php-ar-drone](https://github.com/jolicode/php-ar-drone) - AR-Drone~~
 * [mcustiel/phiremock](https://github.com/mcustiel/phiremock) - HTTP requests mocker and stubber
 * [sculpin](http://sculpin.io) - Static Site Generator
 * [phpbg/watchtv](https://github.com/phpbg/watchtv) - Watch TV (IP TV server made with react php)
