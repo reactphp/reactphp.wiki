@@ -53,6 +53,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * ~~[stefanotorresi/influxdb-php-async](https://github.com/stefanotorresi/influxdb-php-async) - An asynchronous client for InfluxDB~~
 * ~~[tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library~~
 * [tonix-tuft/reactphp-mysql-decorator](https://github.com/tonix-tuft/reactphp-mysql-decorator) - A decorator of the ReactPHP MySQL connection interface which augments its behaviour, e.g. providing binding of associative parameters
+* [voryx/PgAsync](https://github.com/voryx/PgAsync) - Async Reactive Postgres Driver
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
@@ -87,6 +88,7 @@ You've created a new component, library or application built on top of ReactPHP?
 
 ## Network Utilities
 * [apisearch-io/react-socket-middleware-finite-server](https://github.com/apisearch-io/finite-server) - Make a n-limited iterations server, and kill your server gracefuly
+* [binsoul/net-mqtt-client-react](https://github.com/binsoul/net-mqtt-client-react) - Asynchronous MQTT client
 * ~~[clue/icmp-react](https://github.com/clue/php-icmp-react) - Binding for ICMP (ping)~~
 * [clue/reactphp-connection-manager-extra](https://github.com/clue/reactphp-connection-manager-extra) - Extra connection managers
 * [clue/reactphp-http-proxy](https://github.com/clue/reactphp-http-proxy) - Async HTTP CONNECT proxy server connector
