@@ -125,6 +125,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [phpbg/mini-httpd](https://github.com/phpbg/mini-httpd) - Small HTTP server framework
 * [phpbg/rtsp](https://github.com/phpbg/rtsp) - Basic RTSP 1.0 server built on top of react
 * [skydiablo/skyradius](https://github.com/skydiablo/SkyRadius) - RADIUS server & client Framework
+* [rtckit/react-esl](https://github.com/rtckit/reactphp-esl) - Async FreeSWITCH Event Socket Layer (ESL) library
 
 ## Service Clients
 * [clue/reactphp-ami](https://github.com/clue/reactphp-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
