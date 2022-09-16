@@ -109,6 +109,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [clue/reactphp-shell](https://github.com/clue/reactphp-shell) - Async commands within any interactive shell command
 * [clue/reactphp-stdio](https://github.com/clue/reactphp-stdio) - Async command line interfaces (CLI)
 * ~~[clue/readline-react](https://github.com/clue/php-readline-react) - Async binding for the readline extension~~
+* [chemem/php-concurrently](https://github.com/ace411/php-concurrently) - A PHP version of [concurrently](https://npmjs.com/package/concurrently) written atop ReactPHP and RxPHP.
 
 ## Servers/Services
 * ~~[bergie/dnode-php](https://github.com/bergie/dnode-php) - DNode Protocol~~
@@ -188,3 +189,4 @@ You've created a new component, library or application built on top of ReactPHP?
 * [maliknaik16/crimson](https://github.com/maliknaik16/crimson) - Handles HTTP request in a clean way.
 * [andromeda/react-libuv-filesystem](https://github.com/AndromedaGalaxy/reactphp-libuv-filesystem) - Libuv filesystem adapter and watcher for `react/filesystem`
 * [nivpenso/react-file-watcher](https://github.com/nivpenso/react-file-watcher) - An filewatcher abstraction based on reactphp implementing the extensions interfaces.
+* [chemem/asyncify](https://github.com/ace411/asyncify) - A simple PHP library that runs your synchronous PHP functions asynchronously.
