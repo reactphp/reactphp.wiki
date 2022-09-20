@@ -99,6 +99,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [clue/reactphp-ssh-proxy](https://github.com/clue/reactphp-ssh-proxy) - Async SSH proxy server connector
 * ~~[clue/socket-react](https://github.com/clue/php-socket-react) - Binding for low level sockets (ext-sockets)~~
 * ~~[clue/wol-react](https://github.com/clue/php-wake-on-lan-react) - Turn on PCs with Wake-on-LAN (WOL)~~
+* [edgetelemetrics/reactphp-dns-over-https-client](https://github.com/lucasnetau/reactphp-dns-over-https-client) - DNS over HTTPS (DoH) Executor for ReactPHP/DNS
 * ~~[maciejmrozinski/reactphp-varnish-esi-booster](https://github.com/maciejmrozinski/reactphp-varnish-esi-booster) - Varnish Esi Booster is an asynchronous, PSR-7 and PSR-15 compatible middleware~~
 * ~~[rithis-archive/find-your-domain](https://github.com/rithis-archive/find-your-domain) - Domain name finder~~
 * ~~[RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)~~
