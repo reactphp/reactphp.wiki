@@ -54,7 +54,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * ~~[tatikoma/react-cassandra](https://github.com/Tatikoma/react-cassandra) - Performant pure-PHP CQLv4 (Apache Cassandra) sync/async (ReactPHP) library~~
 * [tonix-tuft/reactphp-mysql-decorator](https://github.com/tonix-tuft/reactphp-mysql-decorator) - A decorator of the ReactPHP MySQL connection interface which augments its behaviour, e.g. providing binding of associative parameters
 * [voryx/PgAsync](https://github.com/voryx/PgAsync) - Async Reactive Postgres Driver
-* [skydiablo/reactPHPInfluxDB](https://github.com/skydiablo/ReactPHPInfluxDB) Simple InfluxDB 2 Client
+* [skydiablo/reactphp-influxdb](https://github.com/skydiablo/ReactPHPInfluxDB) Simple InfluxDB 2 Client
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
