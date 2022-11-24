@@ -38,7 +38,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [andromeda/react-libuv-process](https://github.com/AndromedaGalaxy/reactphp-libuv-process) - Libuv Child Processes (current alternative to react/child-process for Windows and/or libuv-fans)
 
 ## Content Management System
-* [Tiki Wiki CMS Groupware](https://tiki.org/HomePage) - A Free and Open Source wiki-based Content Management System implements real-time communication through websockets using RatchetPHP library.
+* [Tiki Wiki CMS Groupware](https://doc.tiki.org/Realtime) - A Free and Open Source wiki-based Content Management System implements real-time communication through websockets using RatchetPHP library.
 
 ## Coroutines
 * ~~[mkjpryor/async](https://bitbucket.org/mkjpryor/async) - Promise-based scheduling (with yield)~~
