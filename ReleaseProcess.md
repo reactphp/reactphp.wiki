@@ -27,8 +27,13 @@ This applies when tagging a new release.
 * `$ git commit`
 * `$ git tag -a vX.Y.Z` (annotated git tag)
 * `$ git push origin master vX.Y.Z`
-* Copy-paste the section from the `CHANGELOG.md` to the repositories' releases page (GitHub feature)
-* Trigger website rebuild so release shows up online instantly (https://github.com/reactphp/website/issues/24)
+* Draft a new release on GitHub and select the pushed tag, then copy-paste the section from the `CHANGELOG.md` to description and publish the release
+* Trigger website rebuild [via GitHub actions](https://github.com/reactphp/website/actions/workflows/ci.yml) so release shows up online instantly (context: https://github.com/reactphp/website/pull/53)
+* Create new discussion in the [Announcements category](https://github.com/orgs/reactphp/discussions/categories/announcements) with the section from `CHANGELOG.md` as description, make sure to link every PR (example: https://github.com/orgs/reactphp/discussions/467)
+* Send out a tweet from the [ReactPHP Twitter account](https://twitter.com/reactphp) containing a screenshot of the GitHub release changelog, a link to the GitHub release and some context what the release is about (example: https://twitter.com/reactphp/status/1567860543116951557)
+* After sending out a tweet, the reactphp-bot will automatically create a new post in the [ReactPHP Gitter channel](https://gitter.im/reactphp/reactphp?at=6387860b473cf966480cbbdc) containing the tweet information 
+
+> The release process currently involves a lot of manual steps, which can be quite time consuming and thus leaves room for improvements. There are already plans to use more automation in the future, any input is welcome.
 
 ## Component checklist
 
