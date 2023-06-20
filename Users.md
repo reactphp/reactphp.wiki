@@ -131,9 +131,10 @@ You've created a new component, library or application built on top of ReactPHP?
 * ~~[wyrihaximus/phunin-node](https://github.com/WyriHaximus/PhuninNode) - munin-node in PHP~~
 * [phpbg/mini-httpd](https://github.com/phpbg/mini-httpd) - Small HTTP server framework
 * [phpbg/rtsp](https://github.com/phpbg/rtsp) - Basic RTSP 1.0 server built on top of react
-* [skydiablo/skyradius](https://github.com/skydiablo/SkyRadius) - RADIUS server & client Framework
 * [rtckit/react-esl](https://github.com/rtckit/reactphp-esl) - Async FreeSWITCH Event Socket Layer (ESL) library
 * [rtckit/eqivo](https://github.com/rtckit/eqivo) - Programmable Voice/Telephony API Platform
+* [skydiablo/skyradius](https://github.com/skydiablo/SkyRadius) - RADIUS server & client Framework
+* [volker.von.hoesslin/reactphp-dhcp-server](https://codeberg.org/volker.von.hoesslin/reactphp-dhcp-server) - Native PHP DHCP Server Framework
 
 ## Service Clients
 * [clue/reactphp-ami](https://github.com/clue/reactphp-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
