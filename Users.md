@@ -85,6 +85,7 @@ You've created a new component, library or application built on top of ReactPHP?
 
 ## GUI
 * [clue/reactphp-zenity](https://github.com/clue/reactphp-zenity) - Build graphical desktop (GUI) applications in PHP
+* [ardillo/loop](https://github.com/ardillo-php/loop) - Event Loop for [Ardillo](https://ardillo.dev) for building cross-platform desktop applications (requires the [Ardillo extension](https://github.com/ardillo-php/ext))
 
 ## Logging
 * [wyrihaximus/react-child-process-psr-3](https://github.com/WyriHaximus/reactphp-child-process-psr-3) - Wrap monolog inside a child process and present it as PSR-3 logger
