@@ -63,6 +63,7 @@ You've created a new component, library or application built on top of ReactPHP?
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
 * ~~[clue/reactphp-buzz](https://github.com/clue/reactphp-buzz) - Simple PSR-7 Promise-based HTTP client~~
+* [edgetelemetrics/reactphp-http-browser-curl](https://github.com/lucasnetau/reactphp-http-browser-curl) - Async cURL replacement for ReactPHP HTTP Browser (HTTP2/3 support, Timing)
 * ~~[khr/react-curl](https://github.com/KhristenkoYura/reactphp-curl) - Async curl client~~
 * [php-http/react-adapter](https://github.com/php-http/react-adapter) - Extends React HTTP client capabilities to use PSR-7 through [httplug](http://php-http.org/) project.
 * ~~[wyrihaximus/react-guzzle](https://github.com/WyriHaximus/ReactGuzzle) - ReactPHP Adapter for Guzzle 4.x~~
