@@ -18,6 +18,7 @@ This applies when tagging a new release.
 
 * make sure milestone on GitHub has all issues closed
   (otherwise delay release or move issues to other milestone as appropriate)
+* close milestone on GitHub
 * make sure `CHANGELOG.md` is complete
   * each item should have ticket number for reference and author for attribution noted
   * You can optionally use this simple script to format all PRs attached to a milestone: https://gist.github.com/clue/a0aa77ec6f364ee8e6412613a6c27ebf
@@ -26,7 +27,6 @@ This applies when tagging a new release.
 * `$ git commit`
 * `$ git tag -a vX.Y.Z` (annotated git tag)
 * `$ git push origin master vX.Y.Z`
-* close milestone on GitHub
 * Draft a new release on GitHub and select the pushed tag, then copy-paste the section from the `CHANGELOG.md` to description and publish the release
 * Trigger website rebuild [via GitHub actions](https://github.com/reactphp/website/actions/workflows/ci.yml) so release shows up online instantly (context: https://github.com/reactphp/website/pull/53)
 * Create new discussion in the [Announcements category](https://github.com/orgs/reactphp/discussions/categories/announcements) with the section from `CHANGELOG.md` as description, make sure to link every PR (example: https://github.com/orgs/reactphp/discussions/467)
