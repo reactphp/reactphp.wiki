@@ -14,6 +14,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [itnelo/reactphp-webdriver](https://github.com/itnelo/reactphp-webdriver) - Async Selenium WebDriver (Grid API client)
 * ~~[markwilson/publictweetstream-php](https://github.com/markwilson/publictweetstream-php)~~
 * [team-reflex/discord-php](https://github.com/discord-php/DiscordPHP) - Async HTTP and websocket API client for Discord
+* [skydiablo/reactphp-unifi-api-client](https://github.com/skydiablo/reactphp-unifi-api-client) - Ubiquiti Unifi Controller API-Client
 
 ## Bitcoin
 * [bitwasp/bitcoin-p2p](https://github.com/Bit-Wasp/bitcoin-p2p-php) Bitcoin P2P network bindings
