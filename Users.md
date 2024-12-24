@@ -187,7 +187,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [skydiablo/sky-ttl-list](https://github.com/skydiablo/SkyTtlList) - Array Interface with TTL for every element
 
 ## Misc
-* [apisearch](http://apisearch.io) - Search service based on ReactPHP
+* ~~[apisearch](http://apisearch.io) - Search service based on ReactPHP~~
 * [beaucollins/phluid-php](https://github.com/beaucollins/phluid-php) - Microframework
 * [dpovshed/octopus](https://github.com/dpovshed/octopus) - Sitemap.xml checker
 * [eole-io/sandstone](https://github.com/eole-io/sandstone) - Silex RestApi with Websockets
