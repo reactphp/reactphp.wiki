@@ -150,10 +150,11 @@ You've created a new component, library or application built on top of ReactPHP?
 * ~~[clue/viewvc-api-react](https://github.com/clue/php-viewvc-api-react) - Async access to ViewVC Subversion/CVS web~~
 * [ratchetphp/Pawl](https://github.com/ratchetphp/Pawl) - WebSocket client
 * [shuchkin/react-smtp-client](https://github.com/shuchkin/react-smtp-client) - SMTP client to send a simple email
-* [skydiablo/koap](https://github.com/skydiablo/keymile-object-access-protocol) - Client library for Keymile MileGate MSAN devices
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [clue/reactphp-mq](https://github.com/clue/reactphp-mq) - Mini Queue, the lightweight in-memory MQ
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
+* [skydiablo/koap](https://github.com/skydiablo/keymile-object-access-protocol) - Client library for Keymile MileGate MSAN devices
+
 
 ## Stream Utilities
 * [clue/reactphp-csv](https://github.com/clue/reactphp-csv) - Streaming CSV (Comma-Separated Values) parser and encoder
