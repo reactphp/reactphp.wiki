@@ -153,7 +153,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [bzikarsky/gearman-async](https://github.com/bzikarsky/gearman-async) - Gearman
 * [clue/reactphp-mq](https://github.com/clue/reactphp-mq) - Mini Queue, the lightweight in-memory MQ
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
-* [skydiablo/koap](https://github.com/skydiablo/keymile-object-access-protocol) - Client library for Keymile MileGate MSAN devices
+* [stadtwerke-schwerin/Keymile-KOAP-Protocol](https://codeberg.org/stadtwerke-schwerin/Keymile-KOAP-Protocol) - Client library for Keymile MileGate MSAN devices
 
 
 ## Stream Utilities
