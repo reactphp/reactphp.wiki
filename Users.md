@@ -60,6 +60,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [voryx/PgAsync](https://github.com/voryx/PgAsync) - Async Reactive Postgres Driver
 * [skydiablo/reactphp-influxdb](https://github.com/skydiablo/ReactPHPInfluxDB) Simple InfluxDB 2 Client
 * [SarafApp/ReactPHP-MySQL-QueryBuilder](https://github.com/SarafApp/ReactPHP-MySQL-QueryBuilder) Easy to use MySQL query builder based on `friends-of-reactphp/mysql`
+* [SWSN/react-crate](https://codeberg.org/stadtwerke-schwerin/react-crate) Asynchronous interface to [CrateDB](https://cratedb.com/) via the HTTP API
 
 ## HTTP Clients
 * [api-clients/transport](https://github.com/php-api-clients/transport) - Middleware infused `clue/buzz-react`
