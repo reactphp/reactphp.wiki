@@ -138,7 +138,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [rocketman/spoa-php](https://github.com/rocketman/spoa-php) - HAProxy Stream Processing Offload Agent (SPOA)
 * [rtckit/react-esl](https://github.com/rtckit/reactphp-esl) - Async FreeSWITCH Event Socket Layer (ESL) library
 * [rtckit/eqivo](https://github.com/rtckit/eqivo) - Programmable Voice/Telephony API Platform
-* [skydiablo/skyradius](https://github.com/skydiablo/SkyRadius) - RADIUS server & client Framework
+* [swsn/react-radius](https://codeberg.org/stadtwerke-schwerin/ReactRadius.git) - RADIUS server & client Framework
 * [volker.von.hoesslin/reactphp-dhcp-server](https://codeberg.org/volker.von.hoesslin/reactphp-dhcp-server) - Native PHP DHCP Server Framework
 
 ## Service Clients
