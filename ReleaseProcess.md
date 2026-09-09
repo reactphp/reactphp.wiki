@@ -28,7 +28,9 @@ This applies when tagging a new release.
 * `$ git tag -a vX.Y.Z` (annotated git tag)
 * `$ git push origin master vX.Y.Z`
 * Draft a new release on GitHub and select the pushed tag, then copy-paste the section from the `CHANGELOG.md` to description and publish the release
+  > Reminder, make sure the changelog and release tag is pushed separately in the previous step, as the releases page will otherwise only create a lightweight tag with no changelog file.
 * Trigger website rebuild [via GitHub actions](https://github.com/reactphp/website/actions/workflows/ci.yml) so release shows up online instantly (context: https://github.com/reactphp/website/pull/53)
+  > This step should trigger automatically, double-check or otherwise trigger a manual rebuild as instructed.
 * Create new discussion in the [Announcements category](https://github.com/orgs/reactphp/discussions/categories/announcements) with the section from `CHANGELOG.md` as description, make sure to link every PR (example: https://github.com/orgs/reactphp/discussions/467)
 * Send out a tweet from the [ReactPHP Twitter account](https://twitter.com/reactphp) containing a screenshot of the GitHub release changelog, a link to the GitHub release and some context what the release is about (example: https://twitter.com/reactphp/status/1567860543116951557)
 * After sending out a tweet, the reactphp-bot will automatically create a new post in the [ReactPHP Gitter channel](https://gitter.im/reactphp/reactphp?at=6387860b473cf966480cbbdc) containing the tweet information 
