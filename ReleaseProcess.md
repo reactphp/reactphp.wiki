@@ -33,9 +33,34 @@ This applies when tagging a new release.
   > This step should trigger automatically, double-check or otherwise trigger a manual rebuild as instructed.
 * Create new discussion in the [Announcements category](https://github.com/orgs/reactphp/discussions/categories/announcements) with the section from `CHANGELOG.md` as description, make sure to link every PR (example: https://github.com/orgs/reactphp/discussions/467)
 * Send out a tweet from the [ReactPHP Twitter account](https://twitter.com/reactphp) containing a screenshot of the GitHub release changelog, a link to the GitHub release and some context what the release is about (example: https://twitter.com/reactphp/status/1567860543116951557)
-* After sending out a tweet, the reactphp-bot will automatically create a new post in the [ReactPHP Gitter channel](https://gitter.im/reactphp/reactphp?at=6387860b473cf966480cbbdc) containing the tweet information 
+* After sending out a tweet, post the tweet link to the [ReactPHP Gitter channel](https://gitter.im/reactphp/reactphp) manually, as a one-liner plus the bare tweet URL on its own line so it unfurls
+  > This used to be forwarded automatically by the @reactphp-bot, but this broke with Twitter/X API changes year ago. Until it is replaced, the release is not fully announced until someone posts it by hand.
 
 > The release process currently involves a lot of manual steps, which can be quite time consuming and thus leaves room for improvements. There are already plans to use more automation in the future, any input is welcome.
+
+## Security release checklist
+
+This applies when a release fixes a security issue reported through a [GitHub security advisory](https://docs.github.com/en/code-security/security-advisories).
+It runs in addition to the release checklist above, not instead of it.
+
+Work on the fix happens in the advisory's temporary private fork, so it stays invisible until it is merged.
+
+Prepare all of this while the fix is still private:
+
+* Set the advisory's patched version to the version about to be tagged, as this is the version Dependabot names in its alert. Publishing with it empty tells users they are affected and gives them nothing to upgrade to.
+* Check the advisory description covers the same scope the `CHANGELOG.md` entry claims, which is easy to miss when a component is affected on both the client and the server side and the advisory only describes one of them.
+* Trim any proof of concept down to a minimal reproduction, enough to verify the issue without shipping a ready-made attack kit.
+* In `CHANGELOG.md`, link each GHSA and credit every reporter and every fixer.
+
+Merging the fix out of the private fork is what makes the code public, so it is also the signal to publish the advisories, and only then to tag and release:
+
+* Merge the fix into every affected branch
+* Publish the advisories, which also pushes the CVE record to the CVE List and triggers the Dependabot alerts
+* Run the release checklist above
+
+> A short gap between the merge and the release is unavoidable. Keep it short, since the fix is readable in the public diff from the moment it merges, while the `CHANGELOG.md` links to each GHSA only resolve once the advisory is published.
+
+Afterwards, confirm each advisory resolves at `https://github.com/advisories/GHSA-...` and that the CVE record exists. When creating the announcement discussion, check the credits against the published release, as the discussion is copied from `CHANGELOG.md` and easily picks up an earlier revision that drops reporters or fixers added later.
 
 ## Component checklist
 
