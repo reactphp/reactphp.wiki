@@ -188,6 +188,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [esroyo/backoff-async](https://gitlab.expoteca.com/esroyo/php-backoff-async) - Retry functionality with multiple backoff strategies
 * [rtckit/react-redlock](https://github.com/rtckit/reactphp-redlock) - Asynchronous distributed locks powered by ReactPHP and Redis
 * [skydiablo/sky-ttl-list](https://github.com/skydiablo/SkyTtlList) - Array Interface with TTL for every element
+* [swsn/react-proxy-protocol](https://codeberg.org/stadtwerke-schwerin/react-proxy-protocol) - PROXY protocol v1/v2 decoder/encoder
 
 ## Misc
 * ~~[apisearch](http://apisearch.io) - Search service based on ReactPHP~~
