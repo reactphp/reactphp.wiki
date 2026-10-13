@@ -16,6 +16,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [team-reflex/discord-php](https://github.com/discord-php/DiscordPHP) - Async HTTP and websocket API client for Discord
 * [skydiablo/reactphp-unifi-api-client](https://github.com/skydiablo/reactphp-unifi-api-client) - Ubiquiti Unifi Controller API-Client
 * [swsn/react-nats](https://codeberg.org/stadtwerke-schwerin/react-nats) Async NATS Core client
+* [swsn/react-ldap](https://packagist.org/packages/swsn/react-ldap) Async LDAP client for ReactPHP
 
 ## Bitcoin
 * [bitwasp/bitcoin-p2p](https://github.com/Bit-Wasp/bitcoin-p2p-php) Bitcoin P2P network bindings
