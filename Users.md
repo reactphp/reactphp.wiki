@@ -205,3 +205,6 @@ You've created a new component, library or application built on top of ReactPHP?
 * [andromeda/react-libuv-filesystem](https://github.com/AndromedaGalaxy/reactphp-libuv-filesystem) - Libuv filesystem adapter and watcher for `react/filesystem`
 * [nivpenso/react-file-watcher](https://github.com/nivpenso/react-file-watcher) - An filewatcher abstraction based on reactphp implementing the extensions interfaces.
 * [chemem/asyncify](https://github.com/ace411/asyncify) - A simple PHP library that runs your synchronous PHP functions asynchronously.
+
+## Games
+* [davidnurdin/sonicGamePhp](https://github.com/davidnurdin/sonicGamePhp) - Sonic the Hedgehog (Master System) fan remake written in PHP with SDL2 and a ReactPHP game loop, also playable in the browser (WebAssembly) with online multiplayer
