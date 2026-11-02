@@ -116,6 +116,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * ~~[RobinvdVleuten/react-nntp](https://github.com/RobinvdVleuten/react-nntp)~~
 * ~~[tatikoma/react-mst](https://github.com/Tatikoma/react-mst) - TCP transport layer for microservices communications~~
 * ~~[umpirsky/wisdom](https://github.com/umpirsky/wisdom) - Domain availability checker~~
+* [williameggers/reactphp-ssh-client](https://github.com/williameggers/reactphp-ssh-client) - SSH client
 
 ## Shell
 * [clue/reactphp-shell](https://github.com/clue/reactphp-shell) - Async commands within any interactive shell command
@@ -142,6 +143,7 @@ You've created a new component, library or application built on top of ReactPHP?
 * [rtckit/eqivo](https://github.com/rtckit/eqivo) - Programmable Voice/Telephony API Platform
 * [swsn/react-radius](https://codeberg.org/stadtwerke-schwerin/ReactRadius.git) - RADIUS server & client Framework
 * [volker.von.hoesslin/reactphp-dhcp-server](https://codeberg.org/volker.von.hoesslin/reactphp-dhcp-server) - Native PHP DHCP Server Framework
+* [williameggers/reactphp-ssh-server](https://github.com/williameggers/reactphp-ssh-server) - Standalone, event-driven SSH Server
 
 ## Service Clients
 * [clue/reactphp-ami](https://github.com/clue/reactphp-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
@@ -157,7 +159,6 @@ You've created a new component, library or application built on top of ReactPHP?
 * [clue/reactphp-mq](https://github.com/clue/reactphp-mq) - Mini Queue, the lightweight in-memory MQ
 * [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 * [stadtwerke-schwerin/Keymile-KOAP-Protocol](https://codeberg.org/stadtwerke-schwerin/Keymile-KOAP-Protocol) - Client library for Keymile MileGate MSAN devices
-
 
 ## Stream Utilities
 * [clue/reactphp-csv](https://github.com/clue/reactphp-csv) - Streaming CSV (Comma-Separated Values) parser and encoder
