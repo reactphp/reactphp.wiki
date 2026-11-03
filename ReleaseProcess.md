@@ -33,8 +33,8 @@ This applies when tagging a new release.
   > This step should trigger automatically, double-check or otherwise trigger a manual rebuild as instructed.
 * Create new discussion in the [Announcements category](https://github.com/orgs/reactphp/discussions/categories/announcements) with the section from `CHANGELOG.md` as description, make sure to link every PR (example: https://github.com/orgs/reactphp/discussions/467)
 * Send out a tweet from the [ReactPHP Twitter account](https://twitter.com/reactphp) containing a screenshot of the GitHub release changelog, a link to the GitHub release and some context what the release is about (example: https://twitter.com/reactphp/status/1567860543116951557)
-* After sending out a tweet, post the tweet link to the [ReactPHP Gitter channel](https://gitter.im/reactphp/reactphp) manually, as a one-liner plus the bare tweet URL on its own line so it unfurls
-  > This used to be forwarded automatically by the @reactphp-bot, but this broke with Twitter/X API changes year ago. Until it is replaced, the release is not fully announced until someone posts it by hand.
+* After sending out a tweet, check that @reactphp-bot forwarded it to the [ReactPHP Gitter channel](https://gitter.im/reactphp/reactphp)
+  > The bot forwards every tweet from the ReactPHP Twitter account automatically again since November 2026, usually within a few minutes. If it does not show up within ~15 minutes, post the tweet link by hand, as a one-liner plus the bare tweet URL on its own line so it unfurls.
 
 > The release process currently involves a lot of manual steps, which can be quite time consuming and thus leaves room for improvements. There are already plans to use more automation in the future, any input is welcome.
 
