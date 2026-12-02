@@ -142,8 +142,9 @@ You've created a new component, library or application built on top of ReactPHP?
 * [rtckit/react-esl](https://github.com/rtckit/reactphp-esl) - Async FreeSWITCH Event Socket Layer (ESL) library
 * [rtckit/eqivo](https://github.com/rtckit/eqivo) - Programmable Voice/Telephony API Platform
 * [swsn/react-radius](https://codeberg.org/stadtwerke-schwerin/ReactRadius.git) - RADIUS server & client Framework
-* [volker.von.hoesslin/reactphp-dhcp-server](https://codeberg.org/volker.von.hoesslin/reactphp-dhcp-server) - Native PHP DHCP Server Framework
+* [volker.von.hoesslin/reactphp-dhcp-server](https://codeberg.org/volker.von.hoesslin/reactphp-dhcp-server) - Async reactPHP DHCP Server
 * [williameggers/reactphp-ssh-server](https://github.com/williameggers/reactphp-ssh-server) - Standalone, event-driven SSH Server
+* [volker.von.hoesslin/reactphp-dns-server](https://codeberg.org/volker.von.hoesslin/reactphp-dns-server) Async reactPHP DNS Server
 
 ## Service Clients
 * [clue/reactphp-ami](https://github.com/clue/reactphp-ami) - Event-driven access to the Asterisk Manager Interface (AMI)
